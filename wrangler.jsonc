@@ -1,5 +1,7 @@
 // Cloudflare settings for The Good Ventures Online.
 // Edit the "vars" below, then run `npm run deploy`.
+// Each line is "NAME": "value". Keep the names exactly as they are and put
+// your own addresses in the quotes after the colon.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "good-ventures",
@@ -13,10 +15,9 @@
   "vars": {
     // Your Google Sheet, published as CSV (File > Share > Publish to web).
     // Leave empty to use data/cards.csv from this repository.
-    "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnuLGymCrEFLoV3-N8ika2e_kKpdf7I5ojSN3ccWkDM7028jOLJdwyMIv9zJmYxZiDiO1gIJ8qhiwy/pub?gid=32700406&single=true&output=csv": "",
-    // Where the card images live, e.g. "https://gamificationglobal.com/tgv-cards/".
-    // Leave empty to draw the cards from the sheet data instead.
-    "https://gamificationglobal.com/tgv-cards/": "",
+    "CARDS_CSV_URL": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnuLGymCrEFLoV3-N8ika2e_kKpdf7I5ojSN3ccWkDM7028jOLJdwyMIv9zJmYxZiDiO1gIJ8qhiwy/pub?gid=32700406&single=true&output=csv",
+    // Where the card images live. Leave empty to draw the cards from the sheet data instead.
+    "IMAGE_BASE_URL": "https://gamificationglobal.com/tgv-cards/",
     // File names: {id} = card ID (e.g. 045), {deck} = audience, venture, craft,
     // principle, support, problem or mission.
     "IMAGE_FRONT": "{id}.jpg",
@@ -24,6 +25,6 @@
     // Rooms are deleted after this many hours without activity.
     "ROOM_IDLE_HOURS": "12",
     // Link to the public source code (the AGPL asks you to offer it to players).
-    "https://github.com/itsantonis/good-ventures-online": ""
+    "SOURCE_URL": "https://github.com/itsantonis/good-ventures-online"
   }
 }
