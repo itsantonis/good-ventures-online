@@ -368,3 +368,20 @@ button.card:hover { filter: brightness(1.04); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .card.sel { transform: none; }
 }
+
+/* ---------------------------------------------------------------- card shapes
+   Audience, Venture, Craft, Principle: trading-card size (5:7, set on .card above).
+   Support and Secret Mission: square (70 x 70 mm). Global Problem: A7 landscape (105 x 74 mm). */
+.card.d-S, .card.d-M, .card.empty.sup { aspect-ratio: 1 / 1; }
+.card.d-G { aspect-ratio: 105 / 74; }
+.mrow.d-S .empty-disc { aspect-ratio: 1 / 1; }
+/* A landscape card needs more width for the same height, and smaller type. */
+.problem .card.d-G.big { --cw: 190px; }
+.card.d-G.xl { --cw: min(340px, 78vw); }
+.card.d-G .c-head { font-size: calc(var(--cw) * .08); }
+.card.d-G .c-title { font-size: calc(var(--cw) * .1); }
+.card.d-G .c-text { font-size: calc(var(--cw) * .06); }
+.card.d-G .c-fields { font-size: calc(var(--cw) * .09); }
+.pick .card.d-M { --cw: 140px; }
+@media (max-width: 1260px) { .problem .card.d-G.big { --cw: 170px; } }
+@media (max-width: 820px) { .problem .card.d-G.big { --cw: 140px; } }
