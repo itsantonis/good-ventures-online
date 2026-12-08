@@ -24,6 +24,6 @@
     // Rooms are deleted after this many hours without activity.
     "ROOM_IDLE_HOURS": "12",
     // Link to the public source code (the AGPL asks you to offer it to players).
-    "SOURCE_URL": ""
+    "https://github.com/itsantonis/good-ventures-online": ""
   }
 }
