@@ -728,7 +728,7 @@ function portfolioHTML(i, mine) {
   let mission = '';
   if (mine && pl.mission) {
     const st = pl.score.missionDone;
-    const status = pl.score.manualMission ? 'you decide at the end' : st ? 'accomplished so far' : 'not yet';
+    const status = st === null ? 'the table judges it at the end' : st ? 'accomplished so far' : 'not yet';
     mission = `<button type="button" class="mission-pill" data-act="zoom" data-uid="${pl.mission}">${icon('mission')}Secret Mission: ${esc(title(pl.mission))} <span>(${status})</span></button>`;
   }
   const rows = pl.rows.map((r) => rowHTML(r, mine, t)).join('');
