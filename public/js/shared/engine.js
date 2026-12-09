@@ -683,7 +683,7 @@ export function scores(db, s, { final = s.phase === 'ended' } = {}) {
     if (most > 0 && leaders === 1 && incompletes[i] === most) b.mostIncompletes = S.mostIncompletes;
     let missionDone = null;
     if (pl.mission) {
-      const auto = checkMission(db, pl.mission, pl.rows);
+      const auto = checkMission(db, pl.mission, pl.rows, s.problem);
       missionDone = auto === null ? (pl.missionClaim === null ? null : pl.missionClaim) : auto;
       if (final && missionDone) b.mission = S.mission;
     }
