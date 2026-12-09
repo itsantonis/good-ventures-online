@@ -1,25 +1,23 @@
 // Secret Mission checks, keyed by card ID.
 // The text players read comes from the card sheet; the logic lives here.
-// A mission whose ID is not listed below is "manual": at the end of the game
-// the player who holds it says whether they accomplished it, and everyone sees.
+// A check returns true (accomplished), false (not accomplished) or null
+// (the table has to judge: at the end of the game the holder says whether
+// they accomplished it, and everyone sees). A mission whose ID is not listed
+// below is always judged by the table.
 //
 // Each check receives { db, rows, problem }:
 //   rows    = the player's company rows
 //   problem = the Fields the Global Problem needs, e.g. ['society', 'energy', 'waste', 'society']
+//
+// "Joker" below also covers a Principle turned into a Craft by Ethics First,
+// since it too counts as a Craft of any Field.
 
 import {
   isComplete, hasAudience, isMitigated, activeCombos, craftInfo, rowHasMagic,
 } from './analysis.js';
 import { REAL_FIELDS } from './rules.js';
 
-// The Field a company works in: the Support's Field once complete, otherwise
-// its Craft's Field. Joker Crafts and Principles used as Crafts have no Field
-// until they are pitched.
-function companyField(db, row) {
-  if (isComplete(row)) return row.field;
-  const info = craftInfo(db, row);
-  return info.kind === 'regular' ? info.field : null;
-}
+const isJoker = (info) => info.kind === 'joker' || info.kind === 'wild';
 
 export const MISSION_CHECKS = {
   // SPECIALIST: Complete 3 companies of the same Craft Field (Joker allowed only once)
@@ -40,29 +38,34 @@ export const MISSION_CHECKS = {
   '171': ({ rows }) => rows.filter(isMitigated).length >= 3,
 
   // PLAYTESTER: Build at least 1 complete and 4 incomplete companies contributing to the Problem
-  // An incomplete company counts when it has an Audience and a Craft whose
-  // Field is on the Global Problem. A Joker Craft (or a Principle used as a
-  // Craft) counts too, since it can still be pitched for any of those Fields.
+  // Every one of them needs a Field the Global Problem asks for: the complete
+  // one through its Support, the incomplete ones through their Craft (no other
+  // cards needed). A Joker Craft counts, since it can be pitched for any Field.
   '172': ({ db, rows, problem }) => {
     const needed = new Set(problem);
     const complete = rows.filter((r) => isComplete(r) && needed.has(r.field)).length;
     const incomplete = rows.filter((r) => {
-      if (isComplete(r) || !hasAudience(r)) return false;
+      if (isComplete(r)) return false;
       const info = craftInfo(db, r);
-      return info.kind === 'joker' || info.kind === 'wild' || (info.kind === 'regular' && needed.has(info.field));
+      return isJoker(info) || (info.kind === 'regular' && needed.has(info.field));
     }).length;
     return complete >= 1 && incomplete >= 4;
   },
 
   // COLLECTOR: Have companies with all 5 Craft Fields and Audience (other cards optional)
+  // Each company needs a Craft and an Audience; complete or not doesn't matter.
+  // One Joker Craft can stand in for one missing Field.
   '173': ({ db, rows }) => {
     const seen = new Set();
+    let joker = false;
     for (const r of rows) {
       if (!hasAudience(r)) continue;
-      const f = companyField(db, r);
-      if (f) seen.add(f);
+      const info = craftInfo(db, r);
+      if (info.kind === 'regular') seen.add(info.field);
+      else if (isJoker(info)) joker = true;
     }
-    return REAL_FIELDS.every((f) => seen.has(f));
+    const have = REAL_FIELDS.filter((f) => seen.has(f)).length;
+    return have === REAL_FIELDS.length || (joker && have === REAL_FIELDS.length - 1);
   },
 
   // JOKER: Complete 2 companies with a Joker Craft + 1 with a regular Craft Field
@@ -79,14 +82,24 @@ export const MISSION_CHECKS = {
     return craftToPrinciple && principleToCraft;
   },
 
-  // TREEHUGGER (176) needs human judgement, so it is manual.
+  // TREEHUGGER: Complete 4 companies explicitly related to animals or plants
+  // The game checks the 4 complete companies; whether they relate to animals
+  // or plants (named on a card, or argued in the pitch) is for the table.
+  '176': ({ rows }) => (rows.filter(isComplete).length >= 4 ? null : false),
 };
 
-export const isManualMission = (missionUid) => !MISSION_CHECKS[String(missionUid).split('.')[0]];
+// Missions the table judges, at least in part.
+const TABLE_JUDGED = new Set(['176']);
+const idOf = (missionUid) => String(missionUid).split('.')[0];
+
+export const isManualMission = (missionUid) => TABLE_JUDGED.has(idOf(missionUid)) || !MISSION_CHECKS[idOf(missionUid)];
 
 // problemUid: the game's Global Problem card, for missions that depend on it.
+// Returns true, false, or null when the table has to judge.
 export function checkMission(db, missionUid, rows, problemUid = null) {
-  const fn = MISSION_CHECKS[String(missionUid).split('.')[0]];
+  const fn = MISSION_CHECKS[idOf(missionUid)];
+  if (!fn) return null;
   const problem = (problemUid && db.cards[problemUid]?.fields) || [];
-  return fn ? !!fn({ db, rows, problem }) : null; // null = manual
+  const result = fn({ db, rows, problem });
+  return result === null ? null : !!result;
 }
