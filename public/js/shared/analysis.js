@@ -16,7 +16,7 @@ export const activeCombos = (row) => row.combos.filter((c) => isActive(row, c.ca
 export const hasAllFour = (row) => ROW_SLOTS.every((s) => row.slots[s]);
 export const isMitigated = (row) => !!(row.risk && row.risk.covered && row.slots[row.risk.slot]);
 export const isMitigator = (row, uid) => !!(row.risk && row.risk.covered && row.slots[row.risk.slot] === uid);
-export const hasAudience = (row) => !!(row.slots.A || (row.risk && row.risk.slot === 'A' && row.risk.covered));
+export const hasAudience = (row) => !!row.slots.A;
 export const comboOn = (row, uid) => row.combos.find((c) => c.card === uid) || null;
 
 // A row with no company cards yet (it may hold a waiting Risk).
