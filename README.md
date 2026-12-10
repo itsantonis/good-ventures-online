@@ -88,8 +88,11 @@ To check what the game reads, open `https://<your-game-address>/api/cards`. It l
 | `Effect` | For Magic: `ROW IMMUNE TO RISK`, `BROWSE DECK FOR …`, `USE … AS …`. For Risks: `DISABLE TOP …`. The game follows this text, so a new Magic or Risk written the same way works with no code change. |
 | `Field` | ♟ ♻ ⚡ 💡 💼 ♣ for Crafts and Supports, and the four Fields of a Global Problem. |
 | `ImageVersion` | *(optional, add it if you use images)* Change it whenever you upload new art for that card. This makes browsers fetch the new image instead of showing a cached one. |
+| `Details` | *(optional, online version only)* A longer explanation shown when a player opens a card to read it, in place of the short card text. It also appears under a Secret Mission when a player picks one during setup, and as "Read more" when a card is selected. Leave it empty to show the card's own text. |
 
-Other columns (Version, Special, DeckOriginal, TitleOriginal…) are ignored.
+Other columns (Version, Special, DeckOriginal, TitleOriginal…) are ignored. Add new columns at the end of the sheet, so that anything else reading it by column position (such as a print template) is unaffected.
+
+**Formatting the Details text:** a line break inside the cell stays a line break. An empty line starts a new paragraph. Lines starting with `- ` become a bulleted list, and `**text**` is shown in bold. Everything else appears as plain text.
 
 **Secret Missions:** the text comes from the sheet, and the check lives in `public/js/shared/missions.js`, keyed by card ID. A mission ID that has no check there (TREEHUGGER, or any new mission) becomes a manual mission: at the end of the game, its holder says whether they accomplished it, and the table sees the answer.
 
