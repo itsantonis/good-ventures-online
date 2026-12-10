@@ -4,7 +4,7 @@
 
 import { RemoteConnection, LocalConnection, store, tokenKey } from './net.js';
 import {
-  cardHTML, backHTML, emptySlotHTML, esc, icon, fieldChip, fieldName, setArtConfig, hasArt, plainTitle, effectText,
+  cardHTML, backHTML, emptySlotHTML, esc, icon, fieldChip, fieldName, setArtConfig, hasArt, plainTitle, effectText, richText,
 } from './cardview.js';
 import { RULES, DECKS, ROW_SLOTS, MARKET_DECKS } from './shared/rules.js';
 import * as A from './shared/analysis.js';
@@ -844,7 +844,8 @@ function selDetail(uid) {
   const c = C(uid);
   if (!c) return '';
   const fx = effectText(c);
-  return `<div class="detail"><strong>${esc(plainTitle(c.title))}</strong>${c.field ? ` ${fieldChip(c.field)}` : ''}<span>${esc(c.flavour)}</span>${fx ? `<em>${esc(fx)}</em>` : ''}</div>`;
+  const more = c.details ? btn('Read more', 'zoom', { cls: 'small ghost', data: `data-uid="${esc(uid)}"` }) : '';
+  return `<div class="detail"><strong>${esc(plainTitle(c.title))}</strong>${c.field ? ` ${fieldChip(c.field)}` : ''}<span>${esc(c.flavour)}</span>${fx ? `<em>${esc(fx)}</em>` : ''}${more}</div>`;
 }
 
 function barHTML(t) {
@@ -979,8 +980,12 @@ function zoomModal(uid) {
   const fx = effectText(c);
   const field = c.field ? `<p>${fieldChip(c.field)}</p>` : '';
   const gp = c.fields ? `<p>Required Fields: ${c.fields.map((f) => fieldChip(f)).join(' ')}</p>` : '';
+  // The Details column, when filled in, replaces the short card text here.
+  const text = c.details
+    ? `<div class="details">${richText(c.details)}</div>`
+    : `<p>${esc(c.flavour)}</p>${fx ? `<p><strong>${esc(fx)}</strong></p>` : ''}`;
   return modal(`<div class="zoom">${cardHTML(c, { cls: 'xl' })}<div class="zoom-text">
-      <h3>${esc(plainTitle(c.title))}</h3><p>${esc(c.flavour)}</p>${fx ? `<p><strong>${esc(fx)}</strong></p>` : ''}${field}${gp}
+      <h3>${esc(plainTitle(c.title))}</h3>${text}${field}${gp}
     </div></div>`, { title: c.kind === 'regular' ? DECKS[c.deck].name : c.kind === 'magic' ? 'Magic' : 'Risk' });
 }
 
@@ -990,7 +995,8 @@ function setupModal() {
   const missions = g.settings.missions ? `
     <h3>Choose a Secret Mission</h3>
     <p class="muted">Keep it to yourself. It is worth ${RULES.scoring.mission} points if you accomplish it.</p>
-    <div class="pick">${(g.missionOptions || []).map((u) => cardHTML(C(u), { tag: 'button', cls: su.mission === u ? 'sel' : '', attrs: `data-act="setup-mission" data-uid="${u}"` })).join('')}</div>` : '';
+    <div class="pick">${(g.missionOptions || []).map((u) => cardHTML(C(u), { tag: 'button', cls: su.mission === u ? 'sel' : '', attrs: `data-act="setup-mission" data-uid="${u}"` })).join('')}</div>
+    ${su.mission && C(su.mission)?.details ? `<div class="details boxed"><strong>${esc(title(su.mission))}</strong>${richText(C(su.mission).details)}</div>` : ''}` : '';
   const auds = g.market.A.map((u, i) => (u ? cardHTML(C(u), { tag: 'button', cls: su.market === i ? 'sel' : '', attrs: `data-act="setup-market" data-i="${i}"` }) : '')).join('');
   const ready = su.market !== null && (!g.settings.missions || su.mission);
   return modal(`${missions}

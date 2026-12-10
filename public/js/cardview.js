@@ -17,6 +17,30 @@ export const plainTitle = (t) => String(t || '').replace(/<br\s*\/?>/gi, ' ').re
 
 // Absolute URL, because CSS resolves url() inside a custom property relative to the stylesheet.
 const ICON_BASE = typeof document !== 'undefined' ? new URL('icons/', document.baseURI).href : 'icons/';
+// Formats the Details column: a blank line starts a new paragraph, a single
+// line break stays a line break, lines starting with "- " become a bulleted
+// list, and **text** is bold. Everything else is shown as plain text.
+export function richText(text) {
+  const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  const bullet = /^\s*[-•]\s+/;
+  return String(text || '').replace(/\r\n?/g, '\n').trim().split(/\n\s*\n/).map((block) => {
+    let html = '';
+    let para = [];
+    let items = [];
+    const flush = () => {
+      if (para.length) html += `<p>${para.map(inline).join('<br>')}</p>`;
+      if (items.length) html += `<ul>${items.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>`;
+      para = []; items = [];
+    };
+    for (const line of block.split('\n')) {
+      if (bullet.test(line)) { if (para.length) flush(); items.push(line.replace(bullet, '')); }
+      else { if (items.length) flush(); para.push(line); }
+    }
+    flush();
+    return html;
+  }).join('');
+}
+
 export const iconUrl = (name) => globalThis.TGV_ICONS?.[name] || `${ICON_BASE}${name}.svg`;
 export const icon = (name, cls = '') => `<span class="ic ${cls}" style="--i:url('${iconUrl(name)}')" aria-hidden="true"></span>`;
 export const fieldName = (f) => FIELDS[f]?.name || '';
