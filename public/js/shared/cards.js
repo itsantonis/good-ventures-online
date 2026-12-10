@@ -1,8 +1,11 @@
 // Reads the card sheet (CSV exported or published from Google Sheets) and turns
 // it into the card database the game uses. The sheet keeps its own columns:
 // Version, ID, Copies, Title, Deck, Alt, Alt2, Flavour, Effect, Field, Special, ...
-// Optional extra column: ImageVersion — bump it when you upload new art for a
-// card, so browsers fetch the new image instead of a cached one.
+// Optional extra columns, read only by this online version:
+//   Details      — longer explanations shown when a player opens a card to read
+//                  it (the card face keeps using Flavour)
+//   ImageVersion — bump it when you upload new art for a card, so browsers
+//                  fetch the new image instead of a cached one
 
 import { DECK_COLUMN, FIELDS } from './rules.js';
 
@@ -83,7 +86,7 @@ export function buildCardDb(csvText) {
   const C = {
     id: col('ID'), copies: col('Copies'), title: col('Title'), deck: col('Deck'),
     alt: col('Alt'), alt2: col('Alt2'), flavour: col('Flavour'), effect: col('Effect'),
-    field: col('Field'), imageVersion: col('ImageVersion'),
+    field: col('Field'), imageVersion: col('ImageVersion'), details: col('Details'),
   };
   for (const k of ['id', 'title', 'deck']) {
     if (C[k] < 0) throw new Error(`Card sheet is missing the "${k}" column`);
@@ -110,6 +113,7 @@ export function buildCardDb(csvText) {
       alt2: get(r, 'alt2'),
       icon: kind === 'regular' && deck === 'M' ? get(r, 'field') : '',
       imageVersion: get(r, 'imageVersion'),
+      details: C.details >= 0 ? (r[C.details] || '').replace(/\r\n?/g, '\n').trim() : '',
     };
     if (deck === 'G') {
       card.fields = fields;
