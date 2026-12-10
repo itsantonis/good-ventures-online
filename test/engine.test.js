@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import { loadDb, runGame, checkConservation } from '../tools/simulate.js';
 import { createGame, act, viewFor, scores, GameError } from '../public/js/shared/engine.js';
 import { checkMission } from '../public/js/shared/missions.js';
+import { RULES } from '../public/js/shared/rules.js';
+import { buildCardDb } from '../public/js/shared/cards.js';
+import { richText } from '../public/js/cardview.js';
 import * as A from '../public/js/shared/analysis.js';
 
 const db = loadDb();
@@ -66,6 +69,18 @@ test('card sheet is read correctly', () => {
     assert.equal(f.length, 4);
     assert.equal(new Set(f).size, 3, `${g} should have exactly one duplicate Field`);
   }
+});
+
+test('the optional Details column is read and formatted', () => {
+  assert.equal(db.cards['045'].details, '', 'no Details column: empty');
+  const csv = 'ID,Copies,Title,Deck,Alt,Alt2,Flavour,Effect,Field,Details\n'
+    + '900,1,TEST CARD,AUDIENCE,,,Short text,,,"First line with **bold**.\nSecond line.\n\n- one\n- two <b>x</b>"\n'
+    + '901,1,PLAIN CARD,AUDIENCE,,,Short,,,\n';
+  const d = buildCardDb(csv);
+  assert.equal(d.cards['900'].flavour, 'Short text', 'the card face keeps its own text');
+  assert.equal(d.cards['901'].details, '');
+  assert.equal(richText(d.cards['900'].details),
+    '<p>First line with <strong>bold</strong>.<br>Second line.</p><ul><li>one</li><li>two &lt;b&gt;x&lt;/b&gt;</li></ul>');
 });
 
 test('setup: missions picked in turn order, one Audience each, clean starting hands', () => {
@@ -275,7 +290,7 @@ test('pitch needs a Support of the Craft Field; votes follow the player-count ta
   assert.equal(s.pitches[0].result, 'rejected');
 });
 
-test('rejected pitch: Audience and the Risk with both its cards stay; the rest is played again, then the turn ends', () => {
+test('rejected pitch: Audience and the Risk with both its cards stay; the rest is played again', () => {
   let s = clean();
   const p = s.turn.player;
   const [a1] = ofDeck('A'); const [v1, v2] = ofDeck('V'); const [p1] = ofDeck('P');
@@ -303,7 +318,8 @@ test('rejected pitch: Audience and the Risk with both its cards stay; the rest i
   assert.equal(s.turn.player, p);
   s = go(s, p, { type: 'play', card: craft, row: row.id });
   assert.equal(s.pending, null);
-  assert.notEqual(s.turn.player, p, 'the turn ends after playing the cards back');
+  if (RULES.rejectedPitchEndsTurn) assert.notEqual(s.turn.player, p, 'the turn ends after playing the cards back');
+  else assert.equal(s.turn.player, p, 'the turn goes on after playing the cards back');
   assert.deepEqual(checkConservation(db, s), []);
 });
 
@@ -401,7 +417,7 @@ test('scoring: other companies, combos, most incompletes (with an Audience, 0 on
   assert.equal(sc[p0].mostIncompletes, 0, 'tie gives nobody the point');
 });
 
-test('Secret Missions are checked automatically (Treehugger is manual)', () => {
+test('Secret Missions: Joker, and Treehugger before 4 complete companies', () => {
   const s = clean();
   const p = s.turn.player;
   const jokers = ofDeck('C', 'regular', (c) => c.field === 'joker');
@@ -411,7 +427,84 @@ test('Secret Missions are checked automatically (Treehugger is manual)', () => {
   assert.equal(checkMission(db, '174', s.players[p].rows), false);
   mk(reg, 'energy');
   assert.equal(checkMission(db, '174', s.players[p].rows), true);
-  assert.equal(checkMission(db, '176', s.players[p].rows), null);
+  assert.equal(checkMission(db, '176', s.players[p].rows), false, 'fewer than 4 complete companies');
+});
+
+test('updated Secret Missions: Magician, Playtester, Collector, Chameleon', () => {
+  const s = clean();
+  const p = s.turn.player;
+  const need = db.cards[s.problem].fields;
+  const other = ['society', 'waste', 'energy', 'innovation', 'governance'].find((f) => !need.includes(f));
+  const used = new Set();
+  const pick = (d, pred = () => true) => { const u = db.decks[d].find((x) => db.cards[x].kind === 'regular' && !used.has(x) && pred(db.cards[x])); used.add(u); return u; };
+  const craftOf = (f) => pick('C', (c) => c.field === f);
+  const rows = () => s.players[p].rows;
+  // MAGICIAN: three combos spread over different companies now count
+  const r1 = setRow(s, p, { A: pick('A'), V: pick('V') });
+  const r2 = setRow(s, p, { A: pick('A'), V: pick('V'), P: pick('P') });
+  r1.combos.push({ magic: take(s, byTitle('FUTURE LENSES')), card: r1.slots.V });
+  r2.combos.push({ magic: take(s, byTitle('INDIGENOUS WISDOM')), card: r2.slots.V });
+  assert.equal(checkMission(db, '170', rows(), s.problem), false);
+  r2.combos.push({ magic: take(s, byTitle('PHILOSOPHY')), card: r2.slots.P });
+  assert.equal(checkMission(db, '170', rows(), s.problem), true);
+  // CHAMELEON: both transform Magics, on unfinished companies too
+  const r3 = setRow(s, p, { A: pick('A'), P: pick('C') });
+  r3.combos.push({ magic: take(s, byTitle('STORYTELLING')), card: r3.slots.P });
+  assert.equal(checkMission(db, '175', rows(), s.problem), false);
+  const r4 = setRow(s, p, { A: pick('A'), C: pick('P') });
+  r4.combos.push({ magic: take(s, byTitle('ETHICS FIRST')), card: r4.slots.C });
+  assert.equal(checkMission(db, '175', rows(), s.problem), true);
+});
+
+test('PLAYTESTER: 1 complete and 4 incomplete companies in the Problem\'s Fields', () => {
+  const s = clean();
+  const p = s.turn.player;
+  const need = db.cards[s.problem].fields;
+  const other = ['society', 'waste', 'energy', 'innovation', 'governance'].find((f) => !need.includes(f));
+  const used = new Set();
+  const pick = (d, pred = () => true) => { const u = db.decks[d].find((x) => db.cards[x].kind === 'regular' && !used.has(x) && pred(db.cards[x])); used.add(u); return u; };
+  const rows = () => s.players[p].rows;
+  const done = setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === need[0]), V: pick('V'), P: pick('P') }, { support: pick('S', (c) => c.field === need[0]) });
+  done.field = need[0];
+  for (let i = 0; i < 3; i++) setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === need[1 + (i % 3)]) });
+  setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === other) }); // not on the Problem
+  setRow(s, p, { A: pick('A'), V: pick('V') }); // no Craft
+  assert.equal(checkMission(db, '172', rows(), s.problem), false);
+  setRow(s, p, { C: pick('C', (c) => c.field === 'joker') }); // a Joker Craft alone is enough
+  assert.equal(checkMission(db, '172', rows(), s.problem), true);
+});
+
+test('COLLECTOR: all 5 Craft Fields on companies that have an Audience', () => {
+  const s = clean();
+  const p = s.turn.player;
+  const used = new Set();
+  const pick = (d, pred = () => true) => { const u = db.decks[d].find((x) => db.cards[x].kind === 'regular' && !used.has(x) && pred(db.cards[x])); used.add(u); return u; };
+  const fields = ['society', 'waste', 'energy', 'innovation', 'governance'];
+  for (const f of fields.slice(0, 4)) setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === f) });
+  const last = setRow(s, p, { C: pick('C', (c) => c.field === fields[4]) });
+  assert.equal(checkMission(db, '173', s.players[p].rows, s.problem), false, 'the fifth one has no Audience');
+  last.slots.A = take(s, pick('A'));
+  assert.equal(checkMission(db, '173', s.players[p].rows, s.problem), true);
+  // one Joker can stand in for one missing Field, but not two
+  last.slots.C = take(s, pick('C', (c) => c.field === 'joker'));
+  assert.equal(checkMission(db, '173', s.players[p].rows, s.problem), true, 'Joker fills the fifth Field');
+  const fourth = s.players[p].rows[3];
+  fourth.slots.C = take(s, pick('C', (c) => c.field === 'joker'));
+  assert.equal(checkMission(db, '173', s.players[p].rows, s.problem), false, 'only one Joker counts');
+});
+
+test('TREEHUGGER: needs 4 complete companies, then the table judges', () => {
+  const s = clean();
+  const p = s.turn.player;
+  const used = new Set();
+  const pick = (d, pred = () => true) => { const u = db.decks[d].find((x) => db.cards[x].kind === 'regular' && !used.has(x) && pred(db.cards[x])); used.add(u); return u; };
+  const mk = () => { const r = setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === 'energy'), V: pick('V'), P: pick('P') }, { support: pick('S', (c) => c.field === 'energy') }); r.field = 'energy'; };
+  mk(); mk(); mk();
+  assert.equal(checkMission(db, '176', s.players[p].rows, s.problem), false);
+  // only three energy Supports exist; the fourth company uses another Field
+  const r = setRow(s, p, { A: pick('A'), C: pick('C', (c) => c.field === 'waste'), V: pick('V'), P: pick('P') }, { support: pick('S', (c) => c.field === 'waste') });
+  r.field = 'waste';
+  assert.equal(checkMission(db, '176', s.players[p].rows, s.problem), null);
 });
 
 test('views hide other hands, missions and the order of draw piles', () => {
