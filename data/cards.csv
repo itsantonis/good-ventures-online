@@ -1,23 +1,114 @@
-Version,ID,Copies,Title,Deck,Alt,Alt2,Flavour,Effect,Field,Special,DeckOriginal,TitleOriginal
-The Good Ventures v3.3.1 EN card #,001,1,FUTURE LENSES,VENTURE,MAGIC,PLAY WITH VENTURE,"Use foresight, scenarios and trends to explore possible futures",ROW IMMUNE TO RISK,💫,RiskMagic,VENTURE,FUTURE LENSES
-The Good Ventures v3.3.1 EN card #,002,1,GAMIFICATION,CRAFT,MAGIC,PLAY WITH CRAFT,Use play principles to boost engagement and adoption,BROWSE DECK FOR CRAFT,💫,CraftMagic,CRAFT,GAMIFICATION
-The Good Ventures v3.3.1 EN card #,003,1,STORYTELLING,CRAFT,MAGIC,CRAFT TO PRINCIPLE,"Use fiction, narrative and imagination to unlock new ideas",USE CRAFT AS PRINCIPLE,💫,CraftToPrinciple,CRAFT,STORYTELLING
-The Good Ventures v3.3.1 EN card #,004,1,VIRAL ADOPTION,AUDIENCE,MAGIC,PLAY WITH AUDIENCE,Social media boosts this craft to reach massive audiences,BROWSE DECK FOR AUDIENCE,💫,AudienceMagic,AUDIENCE,VIRAL ADOPTION
-The Good Ventures v3.3.1 EN card #,005,1,ETHICS FIRST,CRAFT,MAGIC,PRINCIPLE TO CRAFT,"Let culture, ethics, and wisdom guide change",USE PRINCIPLE AS CRAFT,💫,PrincipleToCraft,CRAFT,ETHICS FIRST
-The Good Ventures v3.3.1 EN card #,006,1,INDIGENOUS WISDOM,VENTURE,MAGIC,PLAY WITH VENTURE,Traditional knowledge guides business decisions,ROW IMMUNE TO RISK,💫,RiskMagic,VENTURE,INDIGENOUS WISDOM
-The Good Ventures v3.3.1 EN card #,007,1,PHILOSOPHY,PRINCIPLE,MAGIC,PLAY WITH PRINCIPLE,Values guide you through uncertainty into resilience,BROWSE DECK FOR PRINCIPLE,💫,PrincipleMagic,PRINCIPLE,PHILOSOPHY
-The Good Ventures v3.3.1 EN card #,008,1,SHARED FUTURES,PRINCIPLE,MAGIC,PLAY WITH PRINCIPLE,"Imagine and plan tomorrow all together, not just experts",ROW IMMUNE TO RISK,💫,PrincipleMagic,PRINCIPLE,SHARED FUTURES
-The Good Ventures v3.3.1 EN card #,009,1,"WITH US,<br>NOT FOR US",AUDIENCE,MAGIC,PLAY WITH AUDIENCE,People most affected by a decision help shape it from the start,BROWSE DECK FOR AUDIENCE,💫,AudienceMagic,AUDIENCE,"WITH US, NOT FOR US"
-The Good Ventures v3.3.1 EN card #,010,1,DATA BREACH,CRAFT,RISK,INSTANT EFFECT!,Privacy leaks destroy public trust,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,DATA BREACH
-The Good Ventures v3.3.1 EN card #,011,1,MONEY RUNS OUT,CRAFT,RISK,INSTANT EFFECT!,Funding dries up and projects stall,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,MONEY RUNS OUT
-The Good Ventures v3.3.1 EN card #,012,1,PANDEMIC,CRAFT,RISK,INSTANT EFFECT!,"Outbreaks shut down supply, travel, and work overnight",DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,PANDEMIC
-The Good Ventures v3.3.1 EN card #,013,1,REGULATION SHIFT,VENTURE,RISK,INSTANT EFFECT!,New laws suddenly make your approach illegal or costly,DISABLE TOP VENTURE,☢️,VentureRisk,VENTURE,REGULATION SHIFT
-The Good Ventures v3.3.1 EN card #,014,1,STORM STRIKES,CRAFT,RISK,INSTANT EFFECT!,"Floods, fires, or extreme weather disrupt work",DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,STORM STRIKES
-The Good Ventures v3.3.1 EN card #,015,1,SUPPLY SHOCK,VENTURE,RISK,INSTANT EFFECT!,Global crises suddenly break material and food chains,DISABLE TOP VENTURE,☢️,VentureRisk,VENTURE,SUPPLY SHOCK
-The Good Ventures v3.3.1 EN card #,016,1,CONFLICT ZONE,AUDIENCE,RISK,INSTANT EFFECT!,Wars and unrest break supply and operations,DISABLE TOP AUDIENCE,☢️,AudienceRisk,AUDIENCE,CONFLICT ZONE
-The Good Ventures v3.3.1 EN card #,017,1,CULTURE CLASH,AUDIENCE,RISK,INSTANT EFFECT!,Your ideas don’t fit the local values,DISABLE TOP AUDIENCE,☢️,AudienceRisk,AUDIENCE,CULTURE CLASH
-The Good Ventures v3.3.1 EN card #,018,1,GREENWASH TRAP,PRINCIPLE,RISK,INSTANT EFFECT!,False promises kill credibility,DISABLE TOP PRINCIPLE,☢️,PrincipleRisk,PRINCIPLE,GREENWASH TRAP
-The Good Ventures v3.3.1 EN card #,019,1,GROWTH PRESSURE,CRAFT,RISK,INSTANT EFFECT!,Demands for endless growth compromise your principles,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,GROWTH PRESSURE
+Version,ID,Copies,Title,Deck,Alt,Alt2,Flavour,Effect,Field,Special,DeckOriginal,TitleOriginal,Details
+The Good Ventures v3.3.1 EN card #,001,1,FUTURE LENSES,VENTURE,MAGIC,PLAY WITH VENTURE,"Use foresight, scenarios and trends to explore possible futures",ROW IMMUNE TO RISK,💫,RiskMagic,VENTURE,FUTURE LENSES,"Futures thinking explores possible, probable and preferable futures with tools such as scenarios, the Three Horizons and backcasting, so organisations can prepare for change instead of being caught out by it.
+Tuck it under a Venture to shield that company from Risks.
+- **Play:** in a combo with a Venture from your hand, or tuck it under a Venture already on one of your unfinished companies. The combo is one action.
+- **Effect:** while the combo is active, new Risks skip this company and hit your next unfinished company instead. A Risk already on the company stays.
+- **Points:** +2 at the end of the game while the combo is active.
+- **Moving it:** Swap moves the Magic together with its Venture. Taking the combo back into your hand costs one action."
+The Good Ventures v3.3.1 EN card #,002,1,GAMIFICATION,CRAFT,MAGIC,PLAY WITH CRAFT,Use play principles to boost engagement and adoption,BROWSE DECK FOR CRAFT,💫,CraftMagic,CRAFT,GAMIFICATION,"Gamification brings game elements such as challenges, feedback and progress into other settings; Yu-kai Chou's Octalysis framework shows it works best when it builds meaning and creativity rather than manipulating people.
+Pick exactly the Craft you need.
+- **Play:** look through the Craft draw pile, choose any regular Craft (not a Risk or Magic) and play it straight onto one of your companies with this Magic tucked under it. The pile is shuffled afterwards. This is one action, and it stays used even if you stop browsing without choosing.
+- You can also skip browsing and tuck it under a Craft from your hand or one already on a company.
+- **Points:** +2 at the end of the game while the combo is active."
+The Good Ventures v3.3.1 EN card #,003,1,STORYTELLING,CRAFT,MAGIC,CRAFT TO PRINCIPLE,"Use fiction, narrative and imagination to unlock new ideas",USE CRAFT AS PRINCIPLE,💫,CraftToPrinciple,CRAFT,STORYTELLING,"Stories shape which futures people believe are possible: from Ursula K. Le Guin to solarpunk and visionary fiction, imagination has long been used to picture fairer economies and rally people around them.
+Turn a Craft into the company's Principle: the story becomes the value.
+- **Play:** in a combo with a Craft from your hand, played into a company's empty Principle slot. Or tuck it under a Craft already on a company to move that Craft into the Principle slot (which must be free).
+- The Craft now counts as the Principle and loses its Field, so the company still needs another Craft before it can pitch.
+- It doesn't count for the +1 Craft Field bonus.
+- **Points:** +2 at the end of the game while the combo is active. Together with Ethics First, it accomplishes the CHAMELEON mission."
+The Good Ventures v3.3.1 EN card #,004,1,VIRAL ADOPTION,AUDIENCE,MAGIC,PLAY WITH AUDIENCE,Social media boosts this craft to reach massive audiences,BROWSE DECK FOR AUDIENCE,💫,AudienceMagic,AUDIENCE,VIRAL ADOPTION,"People adopt what their peers use and share, so ideas can spread through networks far faster than through advertising, but the same dynamics spread misinformation too, so reach comes with responsibility.
+Pick exactly the Audience you need.
+- **Play:** look through the Audience draw pile, choose any regular Audience (not a Risk or Magic) and play it straight onto one of your companies with this Magic tucked under it. The pile is shuffled afterwards. This is one action, and it stays used even if you stop browsing without choosing.
+- You can also skip browsing and tuck it under a Audience from your hand or one already on a company.
+- **Points:** +2 at the end of the game while the combo is active."
+The Good Ventures v3.3.1 EN card #,005,1,ETHICS FIRST,CRAFT,MAGIC,PRINCIPLE TO CRAFT,"Let culture, ethics, and wisdom guide change",USE PRINCIPLE AS CRAFT,💫,PrincipleToCraft,CRAFT,ETHICS FIRST,"Values can be the heart of what a company offers rather than an add-on: the Inner Development Goals focus on the inner capacities (being, thinking, relating, collaborating, acting) that people need to lead change.
+Turn a Principle into the company's Craft.
+- **Play:** in a combo with a Principle from your hand, played into a company's empty Craft slot. Or tuck it under a Principle already on a company to move that Principle into the Craft slot (which must be free).
+- The Principle counts as a Craft of any Field: when you pitch, choose any Support, and the company takes that Support's Field.
+- Like a Joker Craft, it doesn't count for the +1 Craft Field bonus. For Secret Missions it counts as a Joker Craft, except for the JOKER mission, which needs Joker Craft cards.
+- **Points:** +2 at the end of the game while the combo is active. Together with Storytelling, it accomplishes the CHAMELEON mission."
+The Good Ventures v3.3.1 EN card #,006,1,INDIGENOUS WISDOM,VENTURE,MAGIC,PLAY WITH VENTURE,Traditional knowledge guides business decisions,ROW IMMUNE TO RISK,💫,RiskMagic,VENTURE,INDIGENOUS WISDOM,"Indigenous knowledge systems, from Andean buen vivir to Haudenosaunee seventh-generation thinking, carry long experience of living within ecological limits, and should guide decisions only with their holders' consent and leadership.
+Tuck it under a Venture to shield that company from Risks.
+- **Play:** in a combo with a Venture from your hand, or tuck it under a Venture already on one of your unfinished companies. The combo is one action.
+- **Effect:** while the combo is active, new Risks skip this company and hit your next unfinished company instead. A Risk already on the company stays.
+- **Points:** +2 at the end of the game while the combo is active.
+- **Moving it:** Swap moves the Magic together with its Venture. Taking the combo back into your hand costs one action."
+The Good Ventures v3.3.1 EN card #,007,1,PHILOSOPHY,PRINCIPLE,MAGIC,PLAY WITH PRINCIPLE,Values guide you through uncertainty into resilience,BROWSE DECK FOR PRINCIPLE,💫,PrincipleMagic,PRINCIPLE,PHILOSOPHY,"When the future is uncertain, clear values give direction: Donella Meadows ranked changing a system's goals and paradigms, the ideas it is built on, as the most powerful ways to change it.
+Pick exactly the Principle you need.
+- **Play:** look through the Principle draw pile, choose any regular Principle (not a Risk or Magic) and play it straight onto one of your companies with this Magic tucked under it. The pile is shuffled afterwards. This is one action, and it stays used even if you stop browsing without choosing.
+- You can also skip browsing and tuck it under a Principle from your hand or one already on a company.
+- **Points:** +2 at the end of the game while the combo is active."
+The Good Ventures v3.3.1 EN card #,008,1,SHARED FUTURES,PRINCIPLE,MAGIC,PLAY WITH PRINCIPLE,"Imagine and plan tomorrow all together, not just experts",ROW IMMUNE TO RISK,💫,PrincipleMagic,PRINCIPLE,SHARED FUTURES,"Planning the future together, not only with experts, gives more people a stake in it: participatory scenarios and backcasting let communities choose the future they want and work back from it.
+Tuck it under a Principle to shield that company from Risks.
+- **Play:** in a combo with a Principle from your hand, or tuck it under a Principle already on one of your unfinished companies. The combo is one action.
+- **Effect:** while the combo is active, new Risks skip this company and hit your next unfinished company instead. A Risk already on the company stays.
+- **Points:** +2 at the end of the game while the combo is active.
+- **Moving it:** Swap moves the Magic together with its Principle. Taking the combo back into your hand costs one action."
+The Good Ventures v3.3.1 EN card #,009,1,"WITH US,<br>NOT FOR US",AUDIENCE,MAGIC,PLAY WITH AUDIENCE,People most affected by a decision help shape it from the start,BROWSE DECK FOR AUDIENCE,💫,AudienceMagic,AUDIENCE,"WITH US, NOT FOR US","Co-design means the people most affected by a decision shape it from the start, as the disability rights slogan ""Nothing about us without us"" and Elinor Ostrom's principle of collective choice both insist.
+Pick exactly the Audience you need.
+- **Play:** look through the Audience draw pile, choose any regular Audience (not a Risk or Magic) and play it straight onto one of your companies with this Magic tucked under it. The pile is shuffled afterwards. This is one action, and it stays used even if you stop browsing without choosing.
+- You can also skip browsing and tuck it under a Audience from your hand or one already on a company.
+- **Points:** +2 at the end of the game while the combo is active."
+The Good Ventures v3.3.1 EN card #,010,1,DATA BREACH,CRAFT,RISK,INSTANT EFFECT!,Privacy leaks destroy public trust,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,DATA BREACH,"Personal data is valuable and vulnerable: under the EU's GDPR, organisations must protect it and report serious breaches, and a single leak can undo years of trust.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Craft. If no company qualifies, it waits on a new row and disables the next Craft played there.
+- **Overcome it:** play a new Craft over it. The Risk and both Crafts then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,011,1,MONEY RUNS OUT,CRAFT,RISK,INSTANT EFFECT!,Funding dries up and projects stall,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,MONEY RUNS OUT,"Depending on one or two funders is risky: the UK movement Decolonising Economics closed as a formal organisation in 2026, a reminder of how fragile funding is even for influential organisations.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Craft. If no company qualifies, it waits on a new row and disables the next Craft played there.
+- **Overcome it:** play a new Craft over it. The Risk and both Crafts then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,012,1,PANDEMIC,CRAFT,RISK,INSTANT EFFECT!,"Outbreaks shut down supply, travel, and work overnight",DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,PANDEMIC,"The COVID-19 pandemic showed how quickly supply chains, travel and work can stop, and why systems built only for efficiency, with no slack, break under shocks.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Craft. If no company qualifies, it waits on a new row and disables the next Craft played there.
+- **Overcome it:** play a new Craft over it. The Risk and both Crafts then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,013,1,REGULATION SHIFT,VENTURE,RISK,INSTANT EFFECT!,New laws suddenly make your approach illegal or costly,DISABLE TOP VENTURE,☢️,VentureRisk,VENTURE,REGULATION SHIFT,"Rules can change fast in either direction: in 2026 the EU's Omnibus I removed an estimated 90% of companies from mandatory sustainability reporting, while new green-claims rules banned vague environmental claims.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Venture. If no company qualifies, it waits on a new row and disables the next Venture played there.
+- **Overcome it:** play a new Venture over it. The Risk and both Ventures then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,014,1,STORM STRIKES,CRAFT,RISK,INSTANT EFFECT!,"Floods, fires, or extreme weather disrupt work",DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,STORM STRIKES,"Extreme weather is becoming more frequent and intense as the climate heats up, and climate change is one of the seven planetary boundaries now breached (Planetary Health Check 2026).
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Craft. If no company qualifies, it waits on a new row and disables the next Craft played there.
+- **Overcome it:** play a new Craft over it. The Risk and both Crafts then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,015,1,SUPPLY SHOCK,VENTURE,RISK,INSTANT EFFECT!,Global crises suddenly break material and food chains,DISABLE TOP VENTURE,☢️,VentureRisk,VENTURE,SUPPLY SHOCK,"Long, just-in-time supply chains are efficient but fragile, which is why regenerative thinkers such as John Fullerton argue for balancing efficiency with resilience, for example through local sourcing and diverse suppliers.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Venture. If no company qualifies, it waits on a new row and disables the next Venture played there.
+- **Overcome it:** play a new Venture over it. The Risk and both Ventures then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,016,1,CONFLICT ZONE,AUDIENCE,RISK,INSTANT EFFECT!,Wars and unrest break supply and operations,DISABLE TOP AUDIENCE,☢️,AudienceRisk,AUDIENCE,CONFLICT ZONE,"War destroys lives, infrastructure and markets, and ending wars is one of the eight priorities of the SDSN Sustainable Development Report 2026.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Audience. If no company qualifies, it waits on a new row and disables the next Audience played there.
+- **Overcome it:** play a new Audience over it. The Risk and both Audiences then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,017,1,CULTURE CLASH,AUDIENCE,RISK,INSTANT EFFECT!,Your ideas don’t fit the local values,DISABLE TOP AUDIENCE,☢️,AudienceRisk,AUDIENCE,CULTURE CLASH,"Solutions imported without listening often fail: regenerative development starts from each place's own ""story of place"", and decolonial thinkers warn against imposing one culture's answers on another.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Audience. If no company qualifies, it waits on a new row and disables the next Audience played there.
+- **Overcome it:** play a new Audience over it. The Risk and both Audiences then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,018,1,GREENWASH TRAP,PRINCIPLE,RISK,INSTANT EFFECT!,False promises kill credibility,DISABLE TOP PRINCIPLE,☢️,PrincipleRisk,PRINCIPLE,GREENWASH TRAP,"Greenwashing means claiming environmental benefits you can't prove; the EU's ECGT directive bans generic environmental claims and unverified sustainability labels from 27 September 2026.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Principle. If no company qualifies, it waits on a new row and disables the next Principle played there.
+- **Overcome it:** play a new Principle over it. The Risk and both Principles then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
+The Good Ventures v3.3.1 EN card #,019,1,GROWTH PRESSURE,CRAFT,RISK,INSTANT EFFECT!,Demands for endless growth compromise your principles,DISABLE TOP CRAFT,☢️,CraftRisk,CRAFT,GROWTH PRESSURE,"Investors who need a big exit push companies to grow fast at any cost, which is why post-growth entrepreneurs such as Melanie Rieback avoid investors, dividends and exits and measure success by impact instead.
+A Risk strikes the moment it is revealed: when you draw it from a pile (your action is not used up), or when the Open Market refills after you take a card or change a row.
+- It lands on your topmost unfinished company that has no Risk yet and isn't immune, and disables its Craft. If no company qualifies, it waits on a new row and disables the next Craft played there.
+- **Overcome it:** play a new Craft over it. The Risk and both Crafts then stay together, even if a pitch is rejected, and are worth +2 at the end.
+- If you already have 2 Risks, you may play a new one (for the points if you overcome it) or discard it.
+- When you pitch the company, tell what you intended, how the Risk disrupted it, and how you responded."
 The Good Ventures v3.3.1 EN card #,020,5,REFERENCE,REFERENCE,SCORING,You can place a sticky note here to write your score on!,"<b>🔄 Turn Summary</b>. You have <b>3 actions</b>! Choose any combination from the following options (same action multilple times is permitted):
 <ul>
 <li><b>Draw</b> 1 <span foreground=""#EA7505"" font-weight=""Bold"">Audience</span>, <span foreground=""#8C12E6"" font-weight=""Bold"">Venture</span>, <span foreground=""#0A81D1"" font-weight=""Bold"">Craft</span> or <span foreground=""#6A911C"" font-weight=""Bold"">Principle</span> from draw pile or Open Market into your hand.</li>
@@ -35,160 +126,807 @@ The Good Ventures v3.3.1 EN card #,020,5,REFERENCE,REFERENCE,SCORING,You can pla
 <li><b>+2</b> points: each Risk overcome</li>
 <li><b>+2</b> points: each Magic combo</li>
 <li><b>+4</b> points: if Secret Mission is accomplished</li>
-<li><b>+1</b> point: to the player with the most incomplete companies with an Audience (0 on tie)</li></ul>",,Reference,REFERENCE,REFERENCE
-The Good Ventures v3.3.1 EN card #,021,1,CLIMATE ACTIVISTS,AUDIENCE,,,"People pushing for change, often without resources or institutional backing",,,Audience,AUDIENCE,CLIMATE ACTIVISTS
-The Good Ventures v3.3.1 EN card #,022,1,COMMUNITY ORGANISERS,AUDIENCE,,,"Neighbours solving local problems but lacking time, tools, or funding",,,Audience,AUDIENCE,COMMUNITY ORGANISERS
-The Good Ventures v3.3.1 EN card #,023,1,CREATIVE / CULTURAL LEADERS,AUDIENCE,,,Artists and cultural workers struggling with unstable income and limited spaces,,,Audience,AUDIENCE,CREATIVE / CULTURAL LEADERS
-The Good Ventures v3.3.1 EN card #,024,1,DISABLED / NEURODIVERGENT,AUDIENCE,,,People seeking accessible systems and support not built with them in mind,,,Audience,AUDIENCE,DISABLED / NEURODIVERGENT
-The Good Ventures v3.3.1 EN card #,025,1,HEALTHCARE WORKERS,AUDIENCE,,,"Carers facing burnout, staff shortages, and rising community health needs",,,Audience,AUDIENCE,HEALTHCARE WORKERS
-The Good Ventures v3.3.1 EN card #,026,1,IMPACT FUNDERS,AUDIENCE,,,"Investors seeking trustworthy, high-impact projects but facing information gaps",,,Audience,AUDIENCE,IMPACT FUNDERS
-The Good Ventures v3.3.1 EN card #,027,1,INDIGENOUS COMMUNITIES,AUDIENCE,,,"Stewards of culture and land, often excluded from decisions affecting them",,,Audience,AUDIENCE,INDIGENOUS COMMUNITIES
-The Good Ventures v3.3.1 EN card #,028,1,INDUSTRIAL WORKERS,AUDIENCE,,,"People in factories facing safety risks, automation, and unstable conditions",,,Audience,AUDIENCE,INDUSTRIAL WORKERS
-The Good Ventures v3.3.1 EN card #,029,1,LGBTQIA+ COMMUNITIES,AUDIENCE,,,"People facing discrimination and needing safe, inclusive spaces and services",,,Audience,AUDIENCE,LGBTQIA+ COMMUNITIES
-The Good Ventures v3.3.1 EN card #,030,1,LOCAL BUSINESSES,AUDIENCE,,,Small shops trying to stay competitive while adapting to rising costs,,,Audience,AUDIENCE,LOCAL BUSINESSES
-The Good Ventures v3.3.1 EN card #,031,1,LOCAL GOVERNMENTS,AUDIENCE,,,Managing big expectations with tight budgets and complex planning demands,,,Audience,AUDIENCE,LOCAL GOVERNMENTS
-The Good Ventures v3.3.1 EN card #,032,1,LOW INCOME HOUSEHOLDS,AUDIENCE,,,Families struggling with rising costs and limited access to essential services,,,Audience,AUDIENCE,LOW INCOME HOUSEHOLDS
-The Good Ventures v3.3.1 EN card #,033,1,MIGRANTS / REFUGEES,AUDIENCE,,,People rebuilding their lives while navigating barriers to work and belonging,,,Audience,AUDIENCE,MIGRANTS / REFUGEES
-The Good Ventures v3.3.1 EN card #,034,1,OLDER ADULTS,AUDIENCE,,,"Elders seeking dignity, connection, and better access to care",,,Audience,AUDIENCE,OLDER ADULTS
-The Good Ventures v3.3.1 EN card #,035,1,RETAIL / SERVICE WORKERS,AUDIENCE,,,"Frontline staff dealing with low pay, high stress, and insecure work",,,Audience,AUDIENCE,RETAIL / SERVICE WORKERS
-The Good Ventures v3.3.1 EN card #,036,1,RURAL COMMUNITIES,AUDIENCE,,,"Farmers and neighbours facing climate risks and gaps in transport, health and energy",,,Audience,AUDIENCE,RURAL COMMUNITIES
-The Good Ventures v3.3.1 EN card #,037,1,SMALL PRODUCERS,AUDIENCE,,,Farmers and makers supplying global markets on unfair terms,,,Audience,AUDIENCE,SMALL PRODUCERS
-The Good Ventures v3.3.1 EN card #,038,1,SUSTAINABILITY TEAMS,AUDIENCE,,,Professionals driving change in organisations with limited influence and data,,,Audience,AUDIENCE,SUSTAINABILITY TEAMS
-The Good Ventures v3.3.1 EN card #,039,1,TEACHERS AND SCHOOLS,AUDIENCE,,,Educators needing resources and support to teach in changing environments,,,Audience,AUDIENCE,TEACHERS AND SCHOOLS
-The Good Ventures v3.3.1 EN card #,040,1,TECH WORKERS,AUDIENCE,,,Digital creators needing ethical tools and support for responsible innovation,,,Audience,AUDIENCE,TECH WORKERS
-The Good Ventures v3.3.1 EN card #,041,1,UNIVERSITY STUDENTS,AUDIENCE,,,Learners with ideas but limited pathways to real-world experience or impact,,,Audience,AUDIENCE,UNIVERSITY STUDENTS
-The Good Ventures v3.3.1 EN card #,042,1,WOMEN,AUDIENCE,,,"Women facing pay gaps, unpaid care loads and exclusion from decisions",,,Audience,AUDIENCE,WOMEN
-The Good Ventures v3.3.1 EN card #,043,1,WORKERS IN TRANSITION,AUDIENCE,,,"People whose jobs are changing, needing new skills and stable opportunities",,,Audience,AUDIENCE,WORKERS IN TRANSITION
-The Good Ventures v3.3.1 EN card #,044,1,YOUTH GROUPS,AUDIENCE,,,"Young people eager to act but lacking support, tools, or representation",,,Audience,AUDIENCE,YOUTH GROUPS
-The Good Ventures v3.3.1 EN card #,045,1,ACCESSIBLE DESIGN,CRAFT,,,"Products, spaces and websites usable by everyone",,♟️,Craft,CRAFT,ACCESSIBLE DESIGN
-The Good Ventures v3.3.1 EN card #,046,1,AI SAFETY KITS,CRAFT,,,"Tools and guides that keep AI safe, fair and transparent (e.g. IEEE, AISI, EU AI Act)",,💡,Craft,CRAFT,AI SAFETY KITS
-The Good Ventures v3.3.1 EN card #,047,1,BIOCHAR/ HYDROCHAR,CRAFT,,,Eco-charcoal for healthy soil made from baked plants or pressure-cooked food waste,,♻️,Craft,CRAFT,BIOCHAR
-The Good Ventures v3.3.1 EN card #,048,1,CARE SERVICES,CRAFT,,,"Childcare, elder care and home support",,♟️,Craft,CRAFT,CARE SERVICES
-The Good Ventures v3.3.1 EN card #,049,1,COMMUNITY ASSEMBLIES,CRAFT,,,Facilitate citizen participation in democratic decision-making,,💼,Craft,CRAFT,COMMUNITY ASSEMBLIES
-The Good Ventures v3.3.1 EN card #,050,1,COMMUNITY CLINICS,CRAFT,,,"Sell subscription plans for affordable health care (mental, dental, special care included)",,♟️,Craft,CRAFT,COMMUNITY CLINICS
-The Good Ventures v3.3.1 EN card #,051,1,COOL CITIES,CRAFT,,,"Shade, green roofs and urban gardens that cool cities",,⚡,Craft,CRAFT,COOL CITIES
-The Good Ventures v3.3.1 EN card #,052,1,DESIGN FOR REPAIR,CRAFT,,,"Create goods easy to fix, not throw away (i.e. right to repair)",,♣️,Craft,CRAFT,DESIGN FOR REPAIR
-The Good Ventures v3.3.1 EN card #,053,1,ENERGY COMMUNITIES,CRAFT,,,Set up and run local renewable grids for neighbourhoods,,⚡,Craft,CRAFT,FAIR CHECKS
-The Good Ventures v3.3.1 EN card #,054,1,ENERGY DEALS,CRAFT,,,Aggregate and broker renewable energy and net-zero contracts,,⚡,Craft,CRAFT,ENERGY DEALS
-The Good Ventures v3.3.1 EN card #,055,1,FAIR FINANCE APPS,CRAFT,,,Apps and funds for investing in mission-driven ventures,,💼,Craft,CRAFT,FAIR FINANCE APPS
-The Good Ventures v3.3.1 EN card #,056,1,FAIR TRADE HUB,CRAFT,,,Sell access to a marketplace for certified fair products,,💼,Craft,CRAFT,FAIR TRADE HUB
-The Good Ventures v3.3.1 EN card #,057,1,GREEN BUILDERS,CRAFT,,,"Build and retrofit affordable, low-energy homes",,♻️,Craft,CRAFT,GREEN BULDERS
-The Good Ventures v3.3.1 EN card #,058,1,GREEN CREDIT PLATFORMS,CRAFT,,,Platforms to track and trade verified carbon and nature credits,,💡,Craft,CRAFT,GREEN CREDIT PLATFORMS
-The Good Ventures v3.3.1 EN card #,059,1,IMPACT REPORTS,CRAFT,,,"Write reports (e.g. ESG, CSRD) on what companies do for people and planet",,♟️,Craft,CRAFT,IMPACT REPORTS
-The Good Ventures v3.3.1 EN card #,060,1,IOT MONITORING,CRAFT,,,Install smart sensors to track resource use and waste,,💡,Craft,CRAFT,IOT MONITORING
-The Good Ventures v3.3.1 EN card #,061,1,LAND GUARDIANS,CRAFT,,,Sell contracts that pay communities to protect land and water,,💼,Craft,CRAFT,LAND GUARDIANS
-The Good Ventures v3.3.1 EN card #,062,1,LOCAL FOOD BOXES,CRAFT,,,Fresh local produce and rescued surplus food,,♻️,Craft,CRAFT,LOCAL FOOD BOXES
-The Good Ventures v3.3.1 EN card #,063,1,LOCAL MAPPING,CRAFT,,,"Map community voices, skills, and needs before starting projects",,♟️,Craft,CRAFT,LOCAL MAPPING
-The Good Ventures v3.3.1 EN card #,064,1,LOCAL SOURCING,CRAFT,,,"Connect schools, hospitals and councils with local suppliers",,⚡,Craft,CRAFT,LOCAL SOURCING
-The Good Ventures v3.3.1 EN card #,065,1,MARINE RESTORATION,CRAFT,,,"Rebuild coral reefs, mangroves, and coastal ecosystems",,⚡,Craft,CRAFT,MARINE RESTORATION
-The Good Ventures v3.3.1 EN card #,066,1,MICROFINANCE,CRAFT,,,Small loans and insurance for people big banks ignore,,💼,Craft,CRAFT,MICROFINANCE
-The Good Ventures v3.3.1 EN card #,067,1,OWNERSHIP SHIFTS,CRAFT,,,Help companies move to worker or community ownership,,♣️,Craft,CRAFT,OWNERSHIP SHIFTS
-The Good Ventures v3.3.1 EN card #,068,1,PACKAGING REDESIGN,CRAFT,,,"Help companies switch to refillable, compostable, or zero-waste packaging",,♻️,Craft,CRAFT,PACKAGING REDESIGN
-The Good Ventures v3.3.1 EN card #,069,1,PEACE MEDIATION,CRAFT,,,Help communities and organisations resolve conflict,,♟️,Craft,CRAFT,PEACE MEDIATION
-The Good Ventures v3.3.1 EN card #,070,1,PLANNING WORKSHOPS,CRAFT,,,Workshops that redesign businesses with sustainability canvases,,♟️,Craft,CRAFT,PLANNING WORKSHOPS
-The Good Ventures v3.3.1 EN card #,071,1,PLANT-BASED MATERIALS,CRAFT,,,"Goods made from plant-based, compostable materials",,♻️,Craft,CRAFT,PLANT-BASED MATERIALS
-The Good Ventures v3.3.1 EN card #,072,1,PRODUCT PASSPORTS,CRAFT,,,Traceable records of what products are made of and where from,,💡,Craft,CRAFT,PRODUCT PASSPORTS
-The Good Ventures v3.3.1 EN card #,073,1,REGENERATIVE FARMS,CRAFT,,,Grow food in ways that rebuild soil and biodiversity,,💡,Craft,CRAFT,REGENERATIVE FARMS
-The Good Ventures v3.3.1 EN card #,074,1,REPAIR CLUBS,CRAFT,,,"Tool libraries, swap shops and repair workshops",,♻️,Craft,CRAFT,REPAIR CLUBS
-The Good Ventures v3.3.1 EN card #,075,1,SAFE DATA VAULTS,CRAFT,,,"Create a privacy-first data storage (compliance with GDPR, CCPA, etc.)",,💡,Craft,CRAFT,SAFE DATA VAULTS
-The Good Ventures v3.3.1 EN card #,076,1,SEAL OF TRUST,CRAFT,,,Sell third-party verification that companies meet regenerative standards,,💼,Craft,CRAFT,SEAL OF TRUST
-The Good Ventures v3.3.1 EN card #,077,1,SHARED COLD STORAGE,CRAFT,,,Sell shared cold storage spaces for farmers and shops,,⚡,Craft,CRAFT,SHARED COLD STORAGE
-The Good Ventures v3.3.1 EN card #,078,1,SHARED MOBILITY,CRAFT,,,"Sell tickets that give access to buses, bikes, and trains",,⚡,Craft,CRAFT,SHARED MOBILITY
-The Good Ventures v3.3.1 EN card #,079,1,SHIFT LABS,CRAFT,,,Test new rules or innovative models for how systems can change,,♣️,Craft,CRAFT,SHIFT LABS
-The Good Ventures v3.3.1 EN card #,080,1,SKILLS ACADEMY,CRAFT,,,Courses that build green and future-ready skills,,♟️,Craft,CRAFT,SKILLS ACADEMY
-The Good Ventures v3.3.1 EN card #,081,1,SMART CONSUMER GUIDES,CRAFT,,,Write guides for sustainable purchasing,,💼,Craft,CRAFT,BUY SMART GUIDES
-The Good Ventures v3.3.1 EN card #,082,1,SYSTEM MAPPING,CRAFT,,,Draw maps that show the big picture of how problems and solutions connect,,💡,Craft,CRAFT,SYSTEM MAPS
-The Good Ventures v3.3.1 EN card #,083,1,TRASH TO TREASURE,CRAFT,,,Sell refurbished products and goods made from upcycled or recycled waste,,♻️,Craft,CRAFT,TRASH TO TREASURE
-The Good Ventures v3.3.1 EN card #,084,1,TRUSTED NEWS,CRAFT,,,Independent journalism and fact-checking,,💡,Craft,CRAFT,TRUSTED NEWS
-The Good Ventures v3.3.1 EN card #,085,1,WATER WINS,CRAFT,,,Sell systems that help homes and firms cut water use,,⚡,Craft,CRAFT,WATER WINS
-The Good Ventures v3.3.1 EN card #,086,1,WELLBEING HUBS,CRAFT,,,Create community spaces for mental health and wellness,,♣️,Craft,CRAFT,WELLBEING HUBS
-The Good Ventures v3.3.1 EN card #,087,1,WILDLIFE CORRIDORS,CRAFT,,,Design natural habitat strips to connect wildlife populations,,♣️,Craft,CRAFT,WILDLIFE CORRIDORS
-The Good Ventures v3.3.1 EN card #,088,1,WORKPLACE AUDITS,CRAFT,,,"Check workplaces for fairness, safety, and inclusion of all identities",,💼,Craft,CRAFT,WORKPLACE AUDITS
-The Good Ventures v3.3.1 EN card #,089,1,ZERO-WASTE DELIVERY,CRAFT,,,"Sell delivery services with reusable, compostable or no packaging",,♻️,Craft,CRAFT,ZERO-WASTE DELIVERY
-The Good Ventures v3.3.1 EN card #,090,1,BOILING PLANET,GLOBAL PROBLEM,,,"Heatwaves, floods, and storms disrupt life everywhere",,♟️⚡♻️♟️,GlobalProblem,GLOBAL PROBLEM,BOILING PLANET
-The Good Ventures v3.3.1 EN card #,091,1,BROKEN PEACE,GLOBAL PROBLEM,,,Wars and weak cooperation drive instability and forced migration,,⚡♟️💼⚡,GlobalProblem,GLOBAL PROBLEM,BROKEN PEACE
-The Good Ventures v3.3.1 EN card #,092,1,CHOKING CITIES,GLOBAL PROBLEM,,,"Crowded, polluted, and short on affordable housing",,♻️⚡♟️♻️,GlobalProblem,GLOBAL PROBLEM,CHOKING CITIES
-The Good Ventures v3.3.1 EN card #,093,1,CLOSED BOOKS,GLOBAL PROBLEM,,,Millions are locked out of quality education,,💼♟️💡💼,GlobalProblem,GLOBAL PROBLEM,CLOSED BOOKS
-The Good Ventures v3.3.1 EN card #,094,1,COLONIAL HANGOVER,GLOBAL PROBLEM,,,Rich countries still extract wealth and resources from poorer ones,,💡💼♟️💡,GlobalProblem,GLOBAL PROBLEM,COLONIAL HANGOVER
-The Good Ventures v3.3.1 EN card #,095,1,DEBT TRAPS,GLOBAL PROBLEM,,,Poor countries spend money repaying loans instead of schools or hospitals,,⚡💼♟️⚡,GlobalProblem,GLOBAL PROBLEM,DEBT TRAPS
-The Good Ventures v3.3.1 EN card #,096,1,DIGITAL SHADOWS,GLOBAL PROBLEM,,,"Fake news, unsafe AI, and cyber risks erode trust",,♟️💡💼♟️,GlobalProblem,GLOBAL PROBLEM,DIGITAL SHADOWS
-The Good Ventures v3.3.1 EN card #,097,1,DRY TAPS,GLOBAL PROBLEM,,,"Fresh water is scarce, polluted, or mismanaged",,♟️ ⚡ 💼 ♟️,GlobalProblem,GLOBAL PROBLEM,DRY TAPS
-The Good Ventures v3.3.1 EN card #,098,1,EMPTY PLATES,GLOBAL PROBLEM,,,Too many go hungry while food is wasted,,💼♟️♻️💼,GlobalProblem,GLOBAL PROBLEM,EMPTY PLATES
-The Good Ventures v3.3.1 EN card #,099,1,IGNORED VOICES,GLOBAL PROBLEM,,,"Women, minorities, LGBTQIA+, disabled, neurodivergent people left behind",,♻️♟️💼♻️,GlobalProblem,GLOBAL PROBLEM,IGNORED VOICES
-The Good Ventures v3.3.1 EN card #,100,1,SILENT HOSPITALS,GLOBAL PROBLEM,,,Health care is missing where it’s needed most,,💡♟️⚡💡,GlobalProblem,GLOBAL PROBLEM,SILENT HOSPITALS
-The Good Ventures v3.3.1 EN card #,101,1,STUCK ON FOSSIL FUELS,GLOBAL PROBLEM,,,Dirty energy keeps control while clean power is too slow,,♻️⚡💼♻️,GlobalProblem,GLOBAL PROBLEM,STUCK ON FOSSIL FUELS
-The Good Ventures v3.3.1 EN card #,102,1,TOO MUCH STUFF,GLOBAL PROBLEM,,,Rich countries consume more than their fair share of the planet,,♻️♟️💡♻️,GlobalProblem,GLOBAL PROBLEM,TOO MUCH STUFF
-The Good Ventures v3.3.1 EN card #,103,1,UNFAIR SHARES,GLOBAL PROBLEM,,,Wealth and power pile up for the few while jobs remain insecure,,💡♟️💼💡,GlobalProblem,GLOBAL PROBLEM,UNFAIR SHARES
-The Good Ventures v3.3.1 EN card #,104,1,UPROOTED LIVES,GLOBAL PROBLEM,,,Refugees and migrants face danger and lack protection,,💼♟️⚡💼,GlobalProblem,GLOBAL PROBLEM,UPROOTED LIVES
-The Good Ventures v3.3.1 EN card #,105,1,VANISHING WILDS,GLOBAL PROBLEM,,,"Forests, animals, and ecosystems are disappearing fast",,💼♻️♟️💼,GlobalProblem,GLOBAL PROBLEM,VANISHING WILDS
-The Good Ventures v3.3.1 EN card #,106,1,ACCESS FOR ALL,PRINCIPLE,,,"Everyone, especially marginalised groups, must access and benefit from services",,,Principle,PRINCIPLE,ACCESS FOR ALL
-The Good Ventures v3.3.1 EN card #,107,1,BETTER TOGETHER,PRINCIPLE,,,Cooperate with peers instead of crushing competitors,,,Principle,PRINCIPLE,BETTER TOGETHER
-The Good Ventures v3.3.1 EN card #,108,1,BUILT TO LAST,PRINCIPLE,,,"Design things to endure and be repairable, not break quickly",,,Principle,PRINCIPLE,BUILT TO LAST
-The Good Ventures v3.3.1 EN card #,109,1,CARE ECONOMY,PRINCIPLE,,,"Put care for people, nature, and communities at the heart of work",,,Principle,PRINCIPLE,CARE ECONOMY
-The Good Ventures v3.3.1 EN card #,110,1,CHANGE THE RULES,PRINCIPLE,,,Rewrite systems if the old ones don’t serve people or planet,,,Principle,PRINCIPLE,CHANGE THE RULES
-The Good Ventures v3.3.1 EN card #,111,1,COMMUNITY FIRST,PRINCIPLE,,,Build on local strengths and keep value in the community,,,Principle,PRINCIPLE,COMMUNITY FIRST
-The Good Ventures v3.3.1 EN card #,112,1,END COLONIAL EXPLOITATION,PRINCIPLE,,,"End systems that exploit people, cultures, and land",,,Principle,PRINCIPLE,END COLONIAL EXPLOITATION
-The Good Ventures v3.3.1 EN card #,113,1,ENOUGH IS ENOUGH,PRINCIPLE,,,Stop endless growth and focus on what people and planet really need,,,Principle,PRINCIPLE,ENOUGH IS ENOUGH
-The Good Ventures v3.3.1 EN card #,114,1,ETHICAL AI,PRINCIPLE,,,"AI must be safe, fair, and transparent",,,Principle,PRINCIPLE,ETHICAL AI
-The Good Ventures v3.3.1 EN card #,115,1,ETHICAL TRADE,PRINCIPLE,,,Workers and suppliers must be treated fairly and with their rights protected,,,Principle,PRINCIPLE,ETHICAL TRADE
-The Good Ventures v3.3.1 EN card #,116,1,FAIR PAY,PRINCIPLE,,,"All workers, across roles and identities, earn fairly with capped gaps",,,Principle,PRINCIPLE,FAIR PAY
-The Good Ventures v3.3.1 EN card #,117,1,FAIR TAXES,PRINCIPLE,,,"Pay your share where you earn, no loopholes",,,Principle,PRINCIPLE,FAIR TAXES
-The Good Ventures v3.3.1 EN card #,118,1,FUTURE GENERATIONS,PRINCIPLE,,,"Choices today must protect tomorrow, even seven generations ahead",,,Principle,PRINCIPLE,FUTURE GENERATIONS
-The Good Ventures v3.3.1 EN card #,119,1,GENDER EQUALITY,PRINCIPLE,,,"Everyone deserves equal rights and opportunities, regardless of gender",,,Principle,PRINCIPLE,GENDER EQUALITY
-The Good Ventures v3.3.1 EN card #,120,1,HONEST IMPACT,PRINCIPLE,,,Tell the truth about results (e.g. in an ESG report) without twists,,,Principle,PRINCIPLE,HONEST IMPACT
-The Good Ventures v3.3.1 EN card #,121,1,LOCAL DECISIONS,PRINCIPLE,,,"Let people closest to the issue in question decide, toward a just transition",,,Principle,PRINCIPLE,LOCAL DECISIONS
-The Good Ventures v3.3.1 EN card #,122,1,NATURE'S WEB,PRINCIPLE,,,Protect the variety of life that keeps Earth alive (biodiversity),,,Principle,PRINCIPLE,NATURE'S WEB
-The Good Ventures v3.3.1 EN card #,123,1,NO WASTE,PRINCIPLE,,,"Everything should be reused, repaired, recycled, or composted",,,Principle,PRINCIPLE,NO WASTE
-The Good Ventures v3.3.1 EN card #,124,1,OPEN SOURCE SPIRIT,PRINCIPLE,,,"Share knowledge, tools and data freely, as commons (e.g. creative commons licenses)",,,Principle,PRINCIPLE,OPEN SOURCE SPIRIT
-The Good Ventures v3.3.1 EN card #,125,1,POLLUTERS PAY,PRINCIPLE,,,"If you cause harm, you clean it up (i.e. PPP, carbon tax, EU ETS)",,,Principle,PRINCIPLE,POLLUTERS PAY
-The Good Ventures v3.3.1 EN card #,126,1,PRECAUTION,PRINCIPLE,,,"When harm is uncertain, don’t take the risk (new chemicals and materials, AI)",,,Principle,PRINCIPLE,PRECAUTION
-The Good Ventures v3.3.1 EN card #,127,1,"PREVENT, DON'T PATCH",PRINCIPLE,,,"Solve root causes, not just symptoms (i.e. degrowth, Nature-based Solutions)",,,Principle,PRINCIPLE,"PREVENT, DON'T PATCH"
-The Good Ventures v3.3.1 EN card #,128,1,PRIVACY FIRST,PRINCIPLE,,,"Protect people’s data and digital rights (e.g. GDPR, CCPA)",,,Principle,PRINCIPLE,PRIVACY FIRST
-The Good Ventures v3.3.1 EN card #,129,1,REGENERATION,PRINCIPLE,,,Always repair/restore nature and communities instead of chasing growth,,,Principle,PRINCIPLE,REGENERATION
-The Good Ventures v3.3.1 EN card #,130,1,REPAIR THE PAST,PRINCIPLE,,,Make amends for harm done to people and places,,,Principle,PRINCIPLE,REPAIR THE PAST
-The Good Ventures v3.3.1 EN card #,131,1,RESILIENT BY DESIGN,PRINCIPLE,,,Build systems that bend but never break under pressure,,,Principle,PRINCIPLE,RESILIENT BY DESIGN
-The Good Ventures v3.3.1 EN card #,132,1,SPEED OF TRUST,PRINCIPLE,,,"Move at the pace relationships allow, not investors",,,Principle,PRINCIPLE,SPEED OF TRUST
-The Good Ventures v3.3.1 EN card #,133,1,WELLBEING FIRST,PRINCIPLE,,,"Measure success by health, inclusion, and happiness, not just money (post-growth)",,,Principle,PRINCIPLE,WELLBEING FIRST
-The Good Ventures v3.3.1 EN card #,134,1,COMMUNITY BONDS,VENTURE,,,Neighbours invest in the business and share its returns,,,Venture,VENTURE,COMMUNITY BONDS
-The Good Ventures v3.3.1 EN card #,135,1,DEPOSIT LOOPS,VENTURE,,,People pay deposits and get them back on returning a product,,,Venture,VENTURE,DEPOSIT LOOPS
-The Good Ventures v3.3.1 EN card #,136,1,EVERYONE'S SEAT,VENTURE,,,"Workers, communities, and nature as stakeholders",,,Venture,VENTURE,EVERYONE'S SEAT
-The Good Ventures v3.3.1 EN card #,137,1,EXIT TO COMMUNITY,VENTURE,,,Hand the company to users or workers instead of selling equity to investors,,,Venture,VENTURE,EXIT TO COMMUNITY
-The Good Ventures v3.3.1 EN card #,138,1,FREEMIUM,VENTURE,,,Basic service is free but premium features are paid,,,Venture,VENTURE,FREEMIUM
-The Good Ventures v3.3.1 EN card #,139,1,NATURE'S VOICE,VENTURE,,,Give ecosystems a voice in decisions (nature as shareholder),,,Venture,VENTURE,NATURE'S VOICE
-The Good Ventures v3.3.1 EN card #,140,1,NONPROFIT ENTERPRISE,VENTURE,,,"No dividends are paid, but you earn and cover your own income",,,Venture,VENTURE,NONPROFIT ENTERPRISE
-The Good Ventures v3.3.1 EN card #,141,1,PAY-AS-YOU-GO,VENTURE,,,People pay only for what they use instead of unecessary bulks,,,Venture,VENTURE,PAY-AS-YOU-GO
-The Good Ventures v3.3.1 EN card #,142,1,PLATFORM CO-OPS,VENTURE,,,Online services owned and run by their users,,,Venture,VENTURE,PLATFORM CO-OPS
-The Good Ventures v3.3.1 EN card #,143,1,PURPOSE LOCKED,VENTURE,,,Steward ownership (votes separated from profits) or a legal mission lock,,,Venture,VENTURE,PURPOSE LOCKED
-The Good Ventures v3.3.1 EN card #,144,1,REVENUE-BASED FINANCE,VENTURE,,,"Repay investors from a share of revenue, not an exit",,,Venture,VENTURE,REVENUE-BASED FINANCE
-The Good Ventures v3.3.1 EN card #,145,1,SELF-MANAGEMENT,VENTURE,,,Teams decide together without a top-down boss,,,Venture,VENTURE,SELF-MANAGEMENT
-The Good Ventures v3.3.1 EN card #,146,1,SHARED COMMONS LICENSING,VENTURE,,,Fair-use licensing for shared tools or knowledge upkeep,,,Venture,VENTURE,SHARED COMMONS LICENSING
-The Good Ventures v3.3.1 EN card #,147,1,SHARED DATA PROFITS,VENTURE,,,People earn when their data creates value for others,,,Venture,VENTURE,SHARED DATA PROFITS
-The Good Ventures v3.3.1 EN card #,148,1,SHARED OWNERSHIP,VENTURE,,,Cooperative where workers and community own the business,,,Venture,VENTURE,SHARED OWNERSHIP
-The Good Ventures v3.3.1 EN card #,149,1,SHARED SAVINGS,VENTURE,,,Customers and providers split cost savings,,,Venture,VENTURE,SHARED SAVINGS
-The Good Ventures v3.3.1 EN card #,150,1,SLIDING SCALE,VENTURE,,,Those who can pay more cover those who can’t,,,Venture,VENTURE,SLIDING SCALE
-The Good Ventures v3.3.1 EN card #,151,1,STUFF-AS-A-SERVICE,VENTURE,,,Rent or lease products instead of selling them,,,Venture,VENTURE,STUFF-AS-A-SERVICE
-The Good Ventures v3.3.1 EN card #,152,1,SUBSCRIPTIONS,VENTURE,,,Members pay a regular fee for ongoing access,,,Venture,VENTURE,SUBSCRIPTIONS
-The Good Ventures v3.3.1 EN card #,153,1,WORK INTEGRATION,VENTURE,,,Hire and train people shut out of the job market,,,Venture,VENTURE,WORK INTEGRATION
-The Good Ventures v3.3.1 EN card #,154,1,PUBLIC GRANTS,SUPPORT,,,Governments give money to support projects on sustainability,,⚡,Support,SUPPORT,PUBLIC GRANTS
-The Good Ventures v3.3.1 EN card #,155,1,CROWDFUNDING,SUPPORT,,,Many small contributions add up to real project funding,,💡,Support,SUPPORT,CROWDFUNDING
-The Good Ventures v3.3.1 EN card #,156,1,GOOD LAWS,SUPPORT,,,"Laws and rules that make it easier to run fair, green businesses",,💼,Support,SUPPORT,GOOD LAWS
-The Good Ventures v3.3.1 EN card #,157,1,GOOD MARKET,SUPPORT,,,You are listed on a distinguished list of social enterprises,,💡,Support,SUPPORT,GOOD MARKET
-The Good Ventures v3.3.1 EN card #,158,1,GREEN FUNDS,SUPPORT,,,Money that builds clean energy and transport,,⚡,Support,SUPPORT,GREEN FUNDS
-The Good Ventures v3.3.1 EN card #,159,1,IMPACT INVESTORS,SUPPORT,,,"People who invest in doing good, not just making money",,💼,Support,SUPPORT,IMPACT BACKERS
-The Good Ventures v3.3.1 EN card #,160,1,INFRASTRUCTURE,SUPPORT,,,Public infrastructure that makes your supply chain more optimal,,⚡,Support,SUPPORT,INFRASTRUCTURE
-The Good Ventures v3.3.1 EN card #,161,1,NO WASTE CAMPAIGN,SUPPORT,,,Public support for businesses that ditch single-use products,,♻️,Support,SUPPORT,ZERO-WASTE CAMPAIGNS
-The Good Ventures v3.3.1 EN card #,162,1,PARTNERSHIP,SUPPORT,,,One company's waste is another company's supply,,♻️,Support,SUPPORT,PARTNERSHIP
-The Good Ventures v3.3.1 EN card #,163,1,PHILANTHROPY,SUPPORT,,,Donations support bold experiments and new ideas,,💡,Support,SUPPORT,PHILANTHROPY
-The Good Ventures v3.3.1 EN card #,164,1,PRIVATE GRANTS,SUPPORT,,,Foundations give money to support social and green projects,,💼,Support,SUPPORT,PRIVATE GRANTS
-The Good Ventures v3.3.1 EN card #,165,1,RECYCLING REWARDS,SUPPORT,,,"Money to help companies reuse, recycle, compost more and waste less",,♻️,Support,SUPPORT,RECYCLING REWARDS
-The Good Ventures v3.3.1 EN card #,166,1,SOLIDARITY,SUPPORT,,,"Communities share time, skills, and care to support each other",,♟️,Support,SUPPORT,SOLIDARITY
-The Good Ventures v3.3.1 EN card #,167,1,TRAINING,SUPPORT,,,Training course on managing social enterprises optimally,,♟️,Support,SUPPORT,TRAINING
-The Good Ventures v3.3.1 EN card #,168,1,BASIC INCOME,SUPPORT,,,An unconditional safety net to create without fearing for survival,,♟️,Support,SUPPORT,UNIVERSAL BASIC INCOME
-The Good Ventures v3.3.1 EN card #,169,1,SPECIALIST,MISSION,,,Complete 3 companies of the same Craft Field (Joker allowed only once),,🎓,Secret,MISSION,SPECIALIST
-The Good Ventures v3.3.1 EN card #,170,1,MAGICIAN,MISSION,,,Have 3 Magic combos in your portfolio (Support optional),,🧙,Secret,MISSION,MAGICIAN
-The Good Ventures v3.3.1 EN card #,171,1,DAREDEVIL,MISSION,,,Overcome 3 different Risks (Risk + 2 cards for each),,😈,Secret,MISSION,DAREDEVIL
-The Good Ventures v3.3.1 EN card #,172,1,PLAYTESTER,MISSION,,,Build at least 1 complete and 4 incomplete companies contributing to the Problem,,🎭,Secret,MISSION,PLAYTESTER
-The Good Ventures v3.3.1 EN card #,173,1,COLLECTOR,MISSION,,,Have companies with all 5 Craft Fields and Audience (other cards optional),,💌,Secret,MISSION,COLLECTOR
-The Good Ventures v3.3.1 EN card #,174,1,JOKER,MISSION,,,Complete 2 companies with a Joker Craft + 1 with a regular Craft Field,,🃏,Secret,MISSION,JOKER
-The Good Ventures v3.3.1 EN card #,175,1,CHAMELEON,MISSION,,,"Have Magic combos with both ""Storytelling"" and ""Ethics First""",,🦎,Secret,MISSION,CHAMELEON
-The Good Ventures v3.3.1 EN card #,176,1,TREEHUGGER,MISSION,,,Complete 4 companies explicitly related to animals or plants,,🌳,Secret,MISSION,TREEHUGGER
+<li><b>+1</b> point: to the player with the most incomplete companies with an Audience (0 on tie)</li></ul>",,Reference,REFERENCE,REFERENCE,
+The Good Ventures v3.3.1 EN card #,021,1,CLIMATE ACTIVISTS,AUDIENCE,,,"People pushing for change, often without resources or institutional backing",,,Audience,AUDIENCE,CLIMATE ACTIVISTS,"People campaigning for climate action, often as volunteers, students or small grassroots groups, with little money or institutional backing.
+
+**What they need:** Resources, skills, safety and ways to turn pressure into lasting change without burning out.
+
+**Pitch angle:** How does your company give activists tools, income or a platform, without taking over their cause?"
+The Good Ventures v3.3.1 EN card #,022,1,COMMUNITY ORGANISERS,AUDIENCE,,,"Neighbours solving local problems but lacking time, tools, or funding",,,Audience,AUDIENCE,COMMUNITY ORGANISERS,"Neighbours who bring people together to solve local problems, from tenants' groups to food banks.
+
+**What they need:** Time, meeting spaces, practical tools and small amounts of flexible funding. Elinor Ostrom showed that communities can manage shared resources well when they set and monitor their own rules.
+
+**Pitch angle:** What does your company take off organisers' plates?"
+The Good Ventures v3.3.1 EN card #,023,1,CREATIVE / CULTURAL LEADERS,AUDIENCE,,,Artists and cultural workers struggling with unstable income and limited spaces,,,Audience,AUDIENCE,CREATIVE / CULTURAL LEADERS,"Artists, musicians, writers and cultural workers who give communities their stories and spaces, often on unstable, project-based income.
+
+**What they need:** Affordable spaces, fair pay and time to create. Stories shape which futures people believe are possible: solarpunk and visionary fiction are used to imagine fairer economies.
+
+**Pitch angle:** How does your company pay creators fairly, or use culture to drive change?"
+The Good Ventures v3.3.1 EN card #,024,1,DISABLED / NEURODIVERGENT,AUDIENCE,,,People seeking accessible systems and support not built with them in mind,,,Audience,AUDIENCE,DISABLED / NEURODIVERGENT,"Disabled people and neurodivergent people (for example autistic people, or people with ADHD or dyslexia), who meet products, spaces and systems not built with them in mind.
+
+**What they need:** Accessible products, spaces, services and workplaces, and a real say in how they are designed. The disability rights movement's slogan 'Nothing about us without us' asks for design with people, not only for them.
+
+**Pitch angle:** Who did you design this with?"
+The Good Ventures v3.3.1 EN card #,025,1,HEALTHCARE WORKERS,AUDIENCE,,,"Carers facing burnout, staff shortages, and rising community health needs",,,Audience,AUDIENCE,HEALTHCARE WORKERS,"Nurses, doctors, carers and community health workers facing burnout, staff shortages and growing needs.
+
+**What they need:** Safe workloads, fair pay, support for their own wellbeing and tools that save time. Degrowth and wellbeing-economy thinkers argue for expanding care and social infrastructure.
+
+**Pitch angle:** How does your company care for the carers?"
+The Good Ventures v3.3.1 EN card #,026,1,IMPACT FUNDERS,AUDIENCE,,,"Investors seeking trustworthy, high-impact projects but facing information gaps",,,Audience,AUDIENCE,IMPACT FUNDERS,"Investors, foundations and other funders who want their money to do good, but struggle to find trustworthy projects and to know what difference they make.
+
+**What they need:** Honest evidence of impact, and ways to invest that don't force harmful growth. The Five Dimensions of Impact (What, Who, How much, Contribution, Risk) give them a shared language, and revenue-based financing or community shares offer alternatives to the venture-capital exit.
+
+**Pitch angle:** How will a funder know your company's impact is real?"
+The Good Ventures v3.3.1 EN card #,027,1,INDIGENOUS COMMUNITIES,AUDIENCE,,,"Stewards of culture and land, often excluded from decisions affecting them",,,Audience,AUDIENCE,INDIGENOUS COMMUNITIES,"Peoples with deep, long-standing relationships to their lands, waters and cultures, often excluded from decisions that affect them.
+
+**What they need:** Respect for their rights, including free, prior and informed consent (FPIC) before anything happens on their land, and control over their own knowledge. Ideas such as buen vivir and seventh-generation thinking shape regenerative economics, and decolonial thinkers warn against using that knowledge without consent.
+
+**Pitch angle:** Who leads, who decides, and who benefits?"
+The Good Ventures v3.3.1 EN card #,028,1,INDUSTRIAL WORKERS,AUDIENCE,,,"People in factories facing safety risks, automation, and unstable conditions",,,Audience,AUDIENCE,INDUSTRIAL WORKERS,"People in factories, mines, ports and plants facing safety risks, automation and the closure of polluting industries.
+
+**What they need:** Safe conditions, secure jobs, new skills and a voice in how their industry changes, so that the move to a green economy is a just transition. The Mondragon cooperative group in the Basque Country shows that industry can be worker-owned.
+
+**Pitch angle:** How does your company protect workers through change?"
+The Good Ventures v3.3.1 EN card #,029,1,LGBTQIA+ COMMUNITIES,AUDIENCE,,,"People facing discrimination and needing safe, inclusive spaces and services",,,Audience,AUDIENCE,LGBTQIA+ COMMUNITIES,"Lesbian, gay, bisexual, trans, queer, intersex, asexual and other people of diverse sexual orientations and gender identities, who still face discrimination in many places.
+
+**What they need:** Safe, inclusive spaces and services, fair treatment at work and real representation. B Lab's 2026 standards make Justice, Equity, Diversity & Inclusion (JEDI) a required topic for every B Corp.
+
+**Pitch angle:** How does your company create real safety, beyond a rainbow logo?"
+The Good Ventures v3.3.1 EN card #,030,1,LOCAL BUSINESSES,AUDIENCE,,,Small shops trying to stay competitive while adapting to rising costs,,,Audience,AUDIENCE,LOCAL BUSINESSES,"Independent shops, cafes, workshops and service providers trying to stay afloat against rising costs and big competitors.
+
+**What they need:** Fair access to customers and suppliers, affordable premises, and partners rather than platforms that take a cut. Community wealth building, as in Preston (UK), steers the spending of councils, hospitals and universities toward local businesses.
+
+**Pitch angle:** How does your company help money circulate locally?"
+The Good Ventures v3.3.1 EN card #,031,1,LOCAL GOVERNMENTS,AUDIENCE,,,Managing big expectations with tight budgets and complex planning demands,,,Audience,AUDIENCE,LOCAL GOVERNMENTS,"Councils, municipalities and city planners managing high expectations with tight budgets and complex rules.
+
+**What they need:** Trusted partners, planning tools and ways to involve citizens. In Preston (UK), the share of local anchor institutions' spending kept in the city rose from 5% to 18.2% between 2012/13 and 2016/17 (CLES). Almost 50 municipalities take part in the Economy for the Common Good movement.
+
+**Pitch angle:** How does your company help a council do more good with the same budget?"
+The Good Ventures v3.3.1 EN card #,032,1,LOW INCOME HOUSEHOLDS,AUDIENCE,,,Families struggling with rising costs and limited access to essential services,,,Audience,AUDIENCE,LOW INCOME HOUSEHOLDS,"Families and individuals struggling with the rising cost of food, energy, housing and transport, and with limited access to essential services.
+
+**What they need:** Affordable essentials, stable income and dignity. Wellbeing-economy and degrowth proposals include universal basic services, and sliding-scale pricing lets those who can pay more cover those who can't.
+
+**Pitch angle:** How does your company make essentials affordable without making people feel like charity cases?"
+The Good Ventures v3.3.1 EN card #,033,1,MIGRANTS / REFUGEES,AUDIENCE,,,People rebuilding their lives while navigating barriers to work and belonging,,,Audience,AUDIENCE,MIGRANTS / REFUGEES,"People who have moved to a new country, by choice or by force, rebuilding their lives while facing language, legal and social barriers.
+
+**What they need:** Safety, recognition of their skills, work, housing and a sense of belonging. Work-integration social enterprises hire and train people shut out of the job market.
+
+**Pitch angle:** How does your company build on newcomers' skills, not only their needs?"
+The Good Ventures v3.3.1 EN card #,034,1,OLDER ADULTS,AUDIENCE,,,"Elders seeking dignity, connection, and better access to care",,,Audience,AUDIENCE,OLDER ADULTS,"Elders who want to live with dignity, stay connected and get good care as their needs change.
+
+**What they need:** Accessible services, company, health and care support, and chances to share their experience. The care economy puts care at the heart of the economy instead of treating it as a cost.
+
+**Pitch angle:** How does your company value elders as contributors, not only as people to care for?"
+The Good Ventures v3.3.1 EN card #,035,1,RETAIL / SERVICE WORKERS,AUDIENCE,,,"Frontline staff dealing with low pay, high stress, and insecure work",,,Audience,AUDIENCE,RETAIL / SERVICE WORKERS,"Cashiers, cleaners, couriers, hospitality and care staff working on the front line with low pay, high stress and insecure contracts.
+
+**What they need:** A living wage, predictable hours, respect and a voice at work. Through community wealth building, Preston City Council counted 4,230 workers at 41 accredited employers receiving the Real Living Wage in July 2026.
+
+**Pitch angle:** How does your company improve the jobs behind the counter?"
+The Good Ventures v3.3.1 EN card #,036,1,RURAL COMMUNITIES,AUDIENCE,,,"Farmers and neighbours facing climate risks and gaps in transport, health and energy",,,Audience,AUDIENCE,RURAL COMMUNITIES,"Farmers and neighbours in villages and remote areas facing climate risks and gaps in transport, health care, energy and connectivity.
+
+**What they need:** Reliable services, fair prices for what they produce and investment that stays local. Regenerative farming and local renewable energy can bring income back to rural areas, as long as land and benefits stay in community hands.
+
+**Pitch angle:** What does your company bring to the places cities forget?"
+The Good Ventures v3.3.1 EN card #,037,1,SMALL PRODUCERS,AUDIENCE,,,Farmers and makers supplying global markets on unfair terms,,,Audience,AUDIENCE,SMALL PRODUCERS,"Small farmers, fishers and artisans, many in the Global South, who supply global markets but receive a small share of the final price.
+
+**What they need:** Fair prices, direct access to buyers, finance and a say in trade rules. Jason Hickel and other degrowth thinkers describe how unequal exchange moves value from poorer countries to richer ones.
+
+**Pitch angle:** How much of the final price reaches the producer?"
+The Good Ventures v3.3.1 EN card #,038,1,SUSTAINABILITY TEAMS,AUDIENCE,,,Professionals driving change in organisations with limited influence and data,,,Audience,AUDIENCE,SUSTAINABILITY TEAMS,"Sustainability managers and change-makers inside companies and institutions, pushing for change with limited power, budget and data.
+
+**What they need:** Reliable data, practical tools and arguments that convince leadership. The EU's Omnibus I (2026) removed most companies from mandatory sustainability reporting, while new green-claims rules (ECGT, from 27 September 2026) ban vague environmental claims. Voluntary rigour now sets companies apart.
+
+**Pitch angle:** How does your company help them prove real change, not just report it?"
+The Good Ventures v3.3.1 EN card #,039,1,TEACHERS AND SCHOOLS,AUDIENCE,,,Educators needing resources and support to teach in changing environments,,,Audience,AUDIENCE,TEACHERS AND SCHOOLS,"Educators and schools preparing young people for a changing world, often with stretched budgets and crowded timetables.
+
+**What they need:** Resources, training, time and real-world learning opportunities. Systems thinking, futures thinking and games are all ways to teach complex problems.
+
+**Pitch angle:** How does your company make learning more relevant, inclusive or hands-on?"
+The Good Ventures v3.3.1 EN card #,040,1,TECH WORKERS,AUDIENCE,,,Digital creators needing ethical tools and support for responsible innovation,,,Audience,AUDIENCE,TECH WORKERS,"Developers, designers and data specialists who want to build technology that serves people, not just engagement and profit.
+
+**What they need:** Ethical tools, fair working conditions and organisations where they can refuse harmful work. Platform cooperatives (Trebor Scholz, Nathan Schneider) and open-source communities offer alternatives to big-platform ownership.
+
+**Pitch angle:** How does your company let tech workers build tools they're proud of?"
+The Good Ventures v3.3.1 EN card #,041,1,UNIVERSITY STUDENTS,AUDIENCE,,,Learners with ideas but limited pathways to real-world experience or impact,,,Audience,AUDIENCE,UNIVERSITY STUDENTS,"Learners with fresh ideas and energy but few routes to real-world experience or impact.
+
+**What they need:** Mentoring, practice, networks and affordable ways to start. Melanie Rieback teaches Post Growth Entrepreneurship at the University of Amsterdam Business School, showing students how to build businesses without investors or exits.
+
+**Pitch angle:** How does your company turn students' ideas into practice?"
+The Good Ventures v3.3.1 EN card #,042,1,WOMEN,AUDIENCE,,,"Women facing pay gaps, unpaid care loads and exclusion from decisions",,,Audience,AUDIENCE,WOMEN,"Women and girls, who still face pay gaps, carry most unpaid care work and are under-represented where decisions are made.
+
+**What they need:** Equal pay, shared care, safety, and equal access to finance and leadership. Gender equality is part of the Doughnut's social foundation, and Earth4All's empowerment turnaround calls for gender equity, education and pensions.
+
+**Pitch angle:** How does your company recognise care work and share power?"
+The Good Ventures v3.3.1 EN card #,043,1,WORKERS IN TRANSITION,AUDIENCE,,,"People whose jobs are changing, needing new skills and stable opportunities",,,Audience,AUDIENCE,WORKERS IN TRANSITION,"People whose jobs are changing or disappearing because of automation, the climate transition or other economic shifts.
+
+**What they need:** Retraining, income security during the change and good new work close to home. Degrowth and wellbeing-economy proposals include shorter working time and job guarantees.
+
+**Pitch angle:** How does your company make the transition fair for the people in it?"
+The Good Ventures v3.3.1 EN card #,044,1,YOUTH GROUPS,AUDIENCE,,,"Young people eager to act but lacking support, tools, or representation",,,Audience,AUDIENCE,YOUTH GROUPS,"Young people and youth organisations eager to act on the issues that will shape their lives, but short on support, tools and representation.
+
+**What they need:** Real influence, mentoring, safe spaces and resources to lead their own projects. Wales's Well-being of Future Generations Act (2015) created a Future Generations Commissioner to speak for people not yet born.
+
+**Pitch angle:** How does your company give young people real decisions, not just consultation?"
+The Good Ventures v3.3.1 EN card #,045,1,ACCESSIBLE DESIGN,CRAFT,,,"Products, spaces and websites usable by everyone",,♟️,Craft,CRAFT,ACCESSIBLE DESIGN,"Products, buildings, websites and services that everyone can use, including disabled and older people, without special adaptations.
+
+**Why it helps:** Designing for people at the margins often works better for everyone: ramps help parents with prams, and captions help anyone in a noisy room.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,046,1,AI SAFETY KITS,CRAFT,,,"Tools and guides that keep AI safe, fair and transparent (e.g. IEEE, AISI, EU AI Act)",,💡,Craft,CRAFT,AI SAFETY KITS,"Tools, tests and guides that help organisations make their AI safe, fair and transparent, and follow rules such as the EU AI Act.
+
+**Why it helps:** Most organisations using AI can't build these checks themselves. Shared tools make responsible AI affordable.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,047,1,BIOCHAR/ HYDROCHAR,CRAFT,,,Eco-charcoal for healthy soil made from baked plants or pressure-cooked food waste,,♻️,Craft,CRAFT,BIOCHAR,"Charcoal-like soil improvers made by heating plant waste with little oxygen (biochar) or by pressure-cooking wet food waste (hydrochar).
+
+**Why it helps:** It turns waste into a product that can improve soil and store carbon. Like other soil-carbon claims, the long-term effect needs careful verification.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,048,1,CARE SERVICES,CRAFT,,,"Childcare, elder care and home support",,♟️,Craft,CRAFT,CARE SERVICES,"Childcare, elder care and support at home, organised so that both the people cared for and their carers are treated well.
+
+**Why it helps:** Care is essential work that is often underpaid. Care cooperatives and social enterprises can raise quality and pay together.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,049,1,COMMUNITY ASSEMBLIES,CRAFT,,,Facilitate citizen participation in democratic decision-making,,💼,Craft,CRAFT,COMMUNITY ASSEMBLIES,"Organise and facilitate citizens' assemblies and participatory meetings, where residents deliberate and help make decisions.
+
+**Why it helps:** Decisions are fairer and more trusted when the people they affect take part in making them, one of Elinor Ostrom's principles for managing commons.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,050,1,COMMUNITY CLINICS,CRAFT,,,"Sell subscription plans for affordable health care (mental, dental, special care included)",,♟️,Craft,CRAFT,COMMUNITY CLINICS,"Affordable health care through membership plans, including mental, dental and specialist care, close to where people live.
+
+**Why it helps:** Prevention and early care can save suffering and cost compared with emergency treatment later. Health is part of the Doughnut's social foundation.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,051,1,COOL CITIES,CRAFT,,,"Shade, green roofs and urban gardens that cool cities",,⚡,Craft,CRAFT,COOL CITIES,"Shade, trees, green roofs, urban gardens and water features that cool streets and buildings during heatwaves.
+
+**Why it helps:** These nature-based solutions lower heat, soak up rainwater and improve wellbeing, especially in dense neighbourhoods with little green space.
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,052,1,DESIGN FOR REPAIR,CRAFT,,,"Create goods easy to fix, not throw away (i.e. right to repair)",,♣️,Craft,CRAFT,DESIGN FOR REPAIR,"Design products that are easy to open, fix and upgrade, with spare parts and repair information available.
+
+**Why it helps:** Repair keeps products in use longer, in the inner loops of the circular economy. The right-to-repair movement campaigns for laws that require it.
+
+**Field:** Joker. Pitch it for any Support, and the company takes that Support's Field."
+The Good Ventures v3.3.1 EN card #,053,1,ENERGY COMMUNITIES,CRAFT,,,Set up and run local renewable grids for neighbourhoods,,⚡,Craft,CRAFT,FAIR CHECKS,"Set up and run local renewable energy, such as solar or wind with local grids and storage, owned by the neighbourhood.
+
+**Why it helps:** Energy produced and owned locally keeps money and control in the community, and builds support for the clean energy transition.
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,054,1,ENERGY DEALS,CRAFT,,,Aggregate and broker renewable energy and net-zero contracts,,⚡,Craft,CRAFT,ENERGY DEALS,"Bring buyers together and broker contracts for renewable energy and net-zero plans, so smaller organisations get fair access to clean power.
+
+**Why it helps:** Big companies can sign long-term renewable deals on their own. Pooling demand gives schools, shops and councils the same chance.
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,055,1,FAIR FINANCE APPS,CRAFT,,,Apps and funds for investing in mission-driven ventures,,💼,Craft,CRAFT,FAIR FINANCE APPS,"Apps and funds that let people save or invest in mission-driven ventures instead of extractive industries.
+
+**Why it helps:** They move money toward community shares, revenue-based financing and ethical banks. Clear impact data helps savers avoid greenwashing.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,056,1,FAIR TRADE HUB,CRAFT,,,Sell access to a marketplace for certified fair products,,💼,Craft,CRAFT,FAIR TRADE HUB,"A marketplace for certified fair-trade products, where producers get fair prices and buyers can trust where their goods come from.
+
+**Why it helps:** Shorter supply chains mean more of the price reaches small producers.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,057,1,GREEN BUILDERS,CRAFT,,,"Build and retrofit affordable, low-energy homes",,♻️,Craft,CRAFT,GREEN BULDERS,"Build and retrofit affordable homes that use little energy, healthy materials and less waste.
+
+**Why it helps:** Housing and energy are both part of the Doughnut's social foundation, and retrofitting existing buildings saves materials compared with building new.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,058,1,GREEN CREDIT PLATFORMS,CRAFT,,,Platforms to track and trade verified carbon and nature credits,,💡,Craft,CRAFT,GREEN CREDIT PLATFORMS,"Platforms to track, verify and trade carbon and nature credits.
+
+**Why it helps:** Well-run credits can fund the protection of forests, soils and ecosystems. Low-quality credits and the financialisation of nature are major criticisms, so verification and honest claims are essential.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,059,1,IMPACT REPORTS,CRAFT,,,"Write reports (e.g. ESG, CSRD) on what companies do for people and planet",,♟️,Craft,CRAFT,IMPACT REPORTS,"Write reports on what organisations do for people and planet, using frameworks such as the EU's reporting standards (ESRS), the voluntary VSME standard or the Five Dimensions of Impact.
+
+**Why it helps:** Good reporting shows where to improve. Since Omnibus I (2026), most companies no longer have to report, so voluntary, honest reports stand out.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,060,1,IOT MONITORING,CRAFT,,,Install smart sensors to track resource use and waste,,💡,Craft,CRAFT,IOT MONITORING,"Install smart sensors that track energy, water and resource use and waste in real time.
+
+**Why it helps:** You can't reduce what you can't see. Mind privacy, and the energy and materials the devices themselves use.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,061,1,LAND GUARDIANS,CRAFT,,,Sell contracts that pay communities to protect land and water,,💼,Craft,CRAFT,LAND GUARDIANS,"Contracts that pay communities, including Indigenous peoples, to protect and restore land, forests and water.
+
+**Why it helps:** They reward the people who already care for ecosystems, as long as agreements respect their rights and their free, prior and informed consent.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,062,1,LOCAL FOOD BOXES,CRAFT,,,Fresh local produce and rescued surplus food,,♻️,Craft,CRAFT,LOCAL FOOD BOXES,"Boxes of fresh food from nearby farms, plus surplus food rescued before it is wasted.
+
+**Why it helps:** Local supply chains give farmers fairer prices, and rescuing surplus food cuts waste while feeding people.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,063,1,LOCAL MAPPING,CRAFT,,,"Map community voices, skills, and needs before starting projects",,♟️,Craft,CRAFT,LOCAL MAPPING,"Map a community's voices, skills, needs and assets with the people who live there, before a project starts.
+
+**Why it helps:** Starting from local strengths avoids imposing solutions from outside. Regenerative development calls this understanding the 'story of place'.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,064,1,LOCAL SOURCING,CRAFT,,,"Connect schools, hospitals and councils with local suppliers",,⚡,Craft,CRAFT,LOCAL SOURCING,"Connect schools, hospitals, councils and other big local buyers with suppliers in their area.
+
+**Why it helps:** This is the 'progressive procurement' strategy of community wealth building. In Preston (UK), the share of anchor institutions' spending kept in the city rose from 5% to 18.2% between 2012/13 and 2016/17 (CLES).
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,065,1,MARINE RESTORATION,CRAFT,,,"Rebuild coral reefs, mangroves, and coastal ecosystems",,⚡,Craft,CRAFT,MARINE RESTORATION,"Rebuild coral reefs, mangroves, seagrass meadows and other coastal ecosystems.
+
+**Why it helps:** Healthy coasts protect against storms, support fisheries and store carbon. Life below water (SDG 14) is among the goals furthest off track (SDSN 2026).
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,066,1,MICROFINANCE,CRAFT,,,Small loans and insurance for people big banks ignore,,💼,Craft,CRAFT,MICROFINANCE,"Small loans, savings and insurance for people and small businesses that big banks ignore.
+
+**Why it helps:** Access to finance lets people start and grow their livelihoods. High interest rates and over-indebtedness have hurt borrowers in the past, so fair terms matter.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,067,1,OWNERSHIP SHIFTS,CRAFT,,,Help companies move to worker or community ownership,,♣️,Craft,CRAFT,OWNERSHIP SHIFTS,"Help companies move to worker, community or steward ownership, for example when their founders retire.
+
+**Why it helps:** Ownership is the master variable: it shapes what a company does more than its stated values. A founder's retirement is a key moment to keep a business rooted in its mission and place.
+
+**Field:** Joker. Pitch it for any Support, and the company takes that Support's Field."
+The Good Ventures v3.3.1 EN card #,068,1,PACKAGING REDESIGN,CRAFT,,,"Help companies switch to refillable, compostable, or zero-waste packaging",,♻️,Craft,CRAFT,PACKAGING REDESIGN,"Help companies switch to refillable, reusable, compostable or no packaging.
+
+**Why it helps:** Packaging is a major source of waste, and the circular economy puts reuse ahead of recycling.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,069,1,PEACE MEDIATION,CRAFT,,,Help communities and organisations resolve conflict,,♟️,Craft,CRAFT,PEACE MEDIATION,"Help communities and organisations resolve conflicts through dialogue and mediation.
+
+**Why it helps:** Peace and justice are part of the Doughnut's social foundation, and lasting cooperation depends on trust.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,070,1,PLANNING WORKSHOPS,CRAFT,,,Workshops that redesign businesses with sustainability canvases,,♟️,Craft,CRAFT,PLANNING WORKSHOPS,"Run workshops that help organisations redesign themselves with sustainability canvases and tools.
+
+**Why it helps:** Tools such as the Flourishing Business Canvas (Antony Upward) and DEAL's Doughnut Design for Business go beyond profit, to purpose, ownership, governance and finance.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,071,1,PLANT-BASED MATERIALS,CRAFT,,,"Goods made from plant-based, compostable materials",,♻️,Craft,CRAFT,PLANT-BASED MATERIALS,"Goods made from renewable, plant-based and compostable materials instead of plastics and other fossil-based materials.
+
+**Why it helps:** They belong to the circular economy's biological cycle, returning safely to the soil. Check that growing the materials doesn't compete with food or forests.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,072,1,PRODUCT PASSPORTS,CRAFT,,,Traceable records of what products are made of and where from,,💡,Craft,CRAFT,PRODUCT PASSPORTS,"Digital records of what a product is made of, where it comes from, and how to repair or recycle it.
+
+**Why it helps:** Transparency lets buyers check claims and helps repairers and recyclers. The EU is introducing digital product passports for a growing range of products.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,073,1,REGENERATIVE FARMS,CRAFT,,,Grow food in ways that rebuild soil and biodiversity,,💡,Craft,CRAFT,REGENERATIVE FARMS,"Grow food in ways that rebuild soil, water and biodiversity, using cover crops, less tillage, agroforestry and holistic grazing.
+
+**Why it helps:** Healthy soil holds water and carbon and supports more life. 'Regenerative' is widely used in marketing, so show real results.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,074,1,REPAIR CLUBS,CRAFT,,,"Tool libraries, swap shops and repair workshops",,♻️,Craft,CRAFT,REPAIR CLUBS,"Tool libraries, swap shops and repair workshops where people share, fix and exchange things.
+
+**Why it helps:** Sharing and repair cut waste and costs and bring people together. They are the inner loops of the circular economy.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,075,1,SAFE DATA VAULTS,CRAFT,,,"Create a privacy-first data storage (compliance with GDPR, CCPA, etc.)",,💡,Craft,CRAFT,SAFE DATA VAULTS,"Privacy-first data storage that keeps personal and organisational data secure and compliant with laws such as the GDPR and CCPA.
+
+**Why it helps:** People and organisations keep control of their data instead of handing it to big platforms.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,076,1,SEAL OF TRUST,CRAFT,,,Sell third-party verification that companies meet regenerative standards,,💼,Craft,CRAFT,SEAL OF TRUST,"Independent verification that companies really meet social, environmental or regenerative standards.
+
+**Why it helps:** Verified claims fight greenwashing. B Lab's 2026 standards and the EU's green-claims rules both raise the bar for proof.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,077,1,SHARED COLD STORAGE,CRAFT,,,Sell shared cold storage spaces for farmers and shops,,⚡,Craft,CRAFT,SHARED COLD STORAGE,"Shared refrigerated storage that farmers and small shops can rent when they need it.
+
+**Why it helps:** Cold storage reduces food losses after harvest and lets small producers sell when prices are fair, without each building their own.
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,078,1,SHARED MOBILITY,CRAFT,,,"Sell tickets that give access to buses, bikes, and trains",,⚡,Craft,CRAFT,SHARED MOBILITY,"Passes and tickets that combine buses, bikes, trains and shared cars in one service.
+
+**Why it helps:** Good shared transport cuts emissions, congestion and costs, and gives people without cars access to jobs and services.
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,079,1,SHIFT LABS,CRAFT,,,Test new rules or innovative models for how systems can change,,♣️,Craft,CRAFT,SHIFT LABS,"Test new rules, policies or business models in a safe space before they are scaled up.
+
+**Why it helps:** Systems change is hard to predict, so small experiments show what works. Futures tools such as the Three Horizons look for these pockets of the future already present today.
+
+**Field:** Joker. Pitch it for any Support, and the company takes that Support's Field."
+The Good Ventures v3.3.1 EN card #,080,1,SKILLS ACADEMY,CRAFT,,,Courses that build green and future-ready skills,,♟️,Craft,CRAFT,SKILLS ACADEMY,"Courses that build green, digital and future-ready skills for people changing jobs or starting out.
+
+**Why it helps:** A fair transition needs people trained for the jobs a regenerative economy creates.
+
+**Field:** Society. Pitch it for a Society Support."
+The Good Ventures v3.3.1 EN card #,081,1,SMART CONSUMER GUIDES,CRAFT,,,Write guides for sustainable purchasing,,💼,Craft,CRAFT,BUY SMART GUIDES,"Guides that help people and organisations buy sustainably and see through misleading claims.
+
+**Why it helps:** From 27 September 2026, the EU's green-claims rules (ECGT) ban vague claims such as 'eco-friendly' without proof. Guides help buyers know what to trust.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,082,1,SYSTEM MAPPING,CRAFT,,,Draw maps that show the big picture of how problems and solutions connect,,💡,Craft,CRAFT,SYSTEM MAPS,"Draw maps of how problems, causes, actors and solutions connect, such as causal loop diagrams or stakeholder maps.
+
+**Why it helps:** Systems thinking (Donella Meadows) shows where small changes can have big effects: the leverage points.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,083,1,TRASH TO TREASURE,CRAFT,,,Sell refurbished products and goods made from upcycled or recycled waste,,♻️,Craft,CRAFT,TRASH TO TREASURE,"Sell refurbished products and goods made from upcycled or recycled waste.
+
+**Why it helps:** It keeps products and materials in use at their highest value, one of the circular economy's three principles.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,084,1,TRUSTED NEWS,CRAFT,,,Independent journalism and fact-checking,,💡,Craft,CRAFT,TRUSTED NEWS,"Independent journalism and fact-checking that people can rely on.
+
+**Why it helps:** Democracy needs shared facts and critical thinking is increasingly needed when generative AI makes misinformation and disinformation easier to create. Reader-funded or cooperative models can keep news independent of advertisers and owners.
+
+**Field:** Innovation. Pitch it for a Innovation Support."
+The Good Ventures v3.3.1 EN card #,085,1,WATER WINS,CRAFT,,,Sell systems that help homes and firms cut water use,,⚡,Craft,CRAFT,WATER WINS,"Systems that help homes and businesses use less water, such as efficient fittings, rainwater harvesting and water reuse.
+
+**Why it helps:** Freshwater change is one of the planetary boundaries now breached (Planetary Health Check 2026).
+
+**Field:** Energy & Infrastructure. Pitch it for a Energy & Infrastructure Support."
+The Good Ventures v3.3.1 EN card #,086,1,WELLBEING HUBS,CRAFT,,,Create community spaces for mental health and wellness,,♣️,Craft,CRAFT,WELLBEING HUBS,"Community spaces for mental health, rest and connection, from peer support groups to activities in nature.
+
+**Why it helps:** Wellbeing is a goal in itself. Wellbeing-economy thinkers measure success by dignity, nature, connection, fairness and participation.
+
+**Field:** Joker. Pitch it for any Support, and the company takes that Support's Field."
+The Good Ventures v3.3.1 EN card #,087,1,WILDLIFE CORRIDORS,CRAFT,,,Design natural habitat strips to connect wildlife populations,,♣️,Craft,CRAFT,WILDLIFE CORRIDORS,"Design strips of natural habitat, such as hedgerows, riverbanks and green bridges, that connect separated wildlife populations.
+
+**Why it helps:** Connected habitats let species move, feed and breed, protecting biodiversity as landscapes are broken up.
+
+**Field:** Joker. Pitch it for any Support, and the company takes that Support's Field."
+The Good Ventures v3.3.1 EN card #,088,1,WORKPLACE AUDITS,CRAFT,,,"Check workplaces for fairness, safety, and inclusion of all identities",,💼,Craft,CRAFT,WORKPLACE AUDITS,"Check workplaces for fairness, safety and inclusion for people of all identities, and recommend improvements.
+
+**Why it helps:** Fair work and Justice, Equity, Diversity & Inclusion (JEDI) are required topics in B Lab's 2026 B Corp standards.
+
+**Field:** Governance. Pitch it for a Governance Support."
+The Good Ventures v3.3.1 EN card #,089,1,ZERO-WASTE DELIVERY,CRAFT,,,"Sell delivery services with reusable, compostable or no packaging",,♻️,Craft,CRAFT,ZERO-WASTE DELIVERY,"Delivery services with reusable, compostable or no packaging, often by bike or electric vehicle.
+
+**Why it helps:** It cuts packaging waste and the emissions of the last mile of delivery.
+
+**Field:** Waste Management. Pitch it for a Waste Management Support."
+The Good Ventures v3.3.1 EN card #,090,1,BOILING PLANET,GLOBAL PROBLEM,,,"Heatwaves, floods, and storms disrupt life everywhere",,♟️⚡♻️♟️,GlobalProblem,GLOBAL PROBLEM,BOILING PLANET,"Heatwaves, floods, droughts and storms are becoming more frequent and intense as the climate heats up.
+
+**Why it matters:** Climate change is one of the seven planetary boundaries now breached, all of them at record levels (Planetary Health Check 2026). The people who did least to cause it, and have least to adapt with, are hit hardest.
+
+**Pitch angle:** Does your company cut emissions, help people adapt, or both? Who gets protected first?"
+The Good Ventures v3.3.1 EN card #,091,1,BROKEN PEACE,GLOBAL PROBLEM,,,Wars and weak cooperation drive instability and forced migration,,⚡♟️💼⚡,GlobalProblem,GLOBAL PROBLEM,BROKEN PEACE,"Wars, weak international cooperation and competition over resources drive instability and force people to flee their homes.
+
+**Why it matters:** Ending wars is one of the eight priorities of the SDSN Sustainable Development Report 2026, and peace and justice is one of the twelve dimensions of the Doughnut's social foundation.
+
+**Pitch angle:** How does your company build trust between groups, or make communities less dependent on contested resources?"
+The Good Ventures v3.3.1 EN card #,092,1,CHOKING CITIES,GLOBAL PROBLEM,,,"Crowded, polluted, and short on affordable housing",,♻️⚡♟️♻️,GlobalProblem,GLOBAL PROBLEM,CHOKING CITIES,"Cities concentrate people, pollution, heat and waste, while affordable housing becomes scarce.
+
+**Why it matters:** Sustainable cities (SDG 11) are among the goals furthest off track (SDSN Sustainable Development Report 2026). Housing and networks are both part of the Doughnut's social foundation.
+
+**Pitch angle:** What would make your city cleaner, cooler and affordable for the people who keep it running?"
+The Good Ventures v3.3.1 EN card #,093,1,CLOSED BOOKS,GLOBAL PROBLEM,,,Millions are locked out of quality education,,💼♟️💡💼,GlobalProblem,GLOBAL PROBLEM,CLOSED BOOKS,"Millions of children and adults are kept out of quality education by cost, distance, conflict, discrimination or a lack of teachers.
+
+**Why it matters:** Education is one of the twelve dimensions of the Doughnut's social foundation and the focus of SDG 4. Without it, people have fewer ways to shape their own lives and communities.
+
+**Pitch angle:** Who is being left out of learning, and how does your company open the door?"
+The Good Ventures v3.3.1 EN card #,094,1,COLONIAL HANGOVER,GLOBAL PROBLEM,,,Rich countries still extract wealth and resources from poorer ones,,💡💼♟️💡,GlobalProblem,GLOBAL PROBLEM,COLONIAL HANGOVER,"Long after formal colonialism ended, wealth, raw materials and cheap labour still flow from poorer countries to richer ones.
+
+**Why it matters:** Decolonial thinkers such as Maristella Svampa, Alberto Acosta and Eduardo Gudynas call this extractivism, and Jason Hickel writes about the unequal exchange behind it. Mining critical minerals for 'green' technology on Indigenous land risks repeating the pattern.
+
+**Pitch angle:** Whose land, labour and knowledge does your company depend on, and who benefits?"
+The Good Ventures v3.3.1 EN card #,095,1,DEBT TRAPS,GLOBAL PROBLEM,,,Poor countries spend money repaying loans instead of schools or hospitals,,⚡💼♟️⚡,GlobalProblem,GLOBAL PROBLEM,DEBT TRAPS,"Many lower-income countries spend more on repaying foreign debt than on schools, hospitals or climate adaptation.
+
+**Why it matters:** Earth4All (Club of Rome) includes reform of international finance and debt in its poverty turnaround, one of the five 'extraordinary turnarounds' it says humanity needs.
+
+**Pitch angle:** How does your company keep money and energy working locally instead of flowing out to creditors?"
+The Good Ventures v3.3.1 EN card #,096,1,DIGITAL SHADOWS,GLOBAL PROBLEM,,,"Fake news, unsafe AI, and cyber risks erode trust",,♟️💡💼♟️,GlobalProblem,GLOBAL PROBLEM,DIGITAL SHADOWS,"Disinformation, unsafe AI, surveillance and cyberattacks erode trust in information, institutions and each other.
+
+**Why it matters:** Digital work can serve the public instead: Radically Open Security, co-founded by Melanie Rieback, is described as the world's first not-for-profit cybersecurity company.
+
+**Pitch angle:** How does your company make the digital world safer, fairer or more truthful?"
+The Good Ventures v3.3.1 EN card #,097,1,DRY TAPS,GLOBAL PROBLEM,,,"Fresh water is scarce, polluted, or mismanaged",,♟️ ⚡ 💼 ♟️,GlobalProblem,GLOBAL PROBLEM,DRY TAPS,"Fresh water is scarce, polluted or badly managed in many places, and climate change makes droughts and floods worse.
+
+**Why it matters:** Freshwater change is one of the seven planetary boundaries now breached (Planetary Health Check 2026). Water is also part of the Doughnut's social foundation, and shared water sources are a classic commons.
+
+**Pitch angle:** Who controls the water where your company works, and how does it help everyone get a fair share?"
+The Good Ventures v3.3.1 EN card #,098,1,EMPTY PLATES,GLOBAL PROBLEM,,,Too many go hungry while food is wasted,,💼♟️♻️💼,GlobalProblem,GLOBAL PROBLEM,EMPTY PLATES,"Hunger persists in a world that produces enough food, while much of what is grown is lost or wasted.
+
+**Why it matters:** About 645 million people faced chronic hunger in 2025, and 2.1 billion faced moderate or severe food insecurity (UN SDG Report 2026). Sustainable, healthy food systems are one of Earth4All's five turnarounds.
+
+**Pitch angle:** Where is food wasted in your system, and who goes without?"
+The Good Ventures v3.3.1 EN card #,099,1,IGNORED VOICES,GLOBAL PROBLEM,,,"Women, minorities, LGBTQIA+, disabled, neurodivergent people left behind",,♻️♟️💼♻️,GlobalProblem,GLOBAL PROBLEM,IGNORED VOICES,"Women, minorities, LGBTQIA+, disabled and neurodivergent people are often left out of decisions, services and opportunities.
+
+**Why it matters:** Social equity, gender equality and political voice are all part of the Doughnut's social foundation. B Lab's 2026 standards make Justice, Equity, Diversity & Inclusion (JEDI) a required topic for every B Corp.
+
+**Pitch angle:** Did you design your company with the people it affects, or just for them?"
+The Good Ventures v3.3.1 EN card #,100,1,SILENT HOSPITALS,GLOBAL PROBLEM,,,Health care is missing where it’s needed most,,💡♟️⚡💡,GlobalProblem,GLOBAL PROBLEM,SILENT HOSPITALS,"Health care is missing or unaffordable where it is needed most, from remote villages to overstretched city clinics.
+
+**Why it matters:** Health is one of the twelve dimensions of the Doughnut's social foundation. Degrowth and wellbeing-economy thinkers propose expanding care and universal basic services.
+
+**Pitch angle:** How does your company bring care closer to the people who lack it, and keep carers well too?"
+The Good Ventures v3.3.1 EN card #,101,1,STUCK ON FOSSIL FUELS,GLOBAL PROBLEM,,,Dirty energy keeps control while clean power is too slow,,♻️⚡💼♻️,GlobalProblem,GLOBAL PROBLEM,STUCK ON FOSSIL FUELS,"Coal, oil and gas still dominate the world's energy, and the shift to clean power is too slow.
+
+**Why it matters:** Earth4All estimates that its 'Giant Leap', including a clean energy transition, would cost about 2-4% of global income a year, which co-author Sandrine Dixson-Declève says is less than current annual subsidies to fossil fuel industries. The EU's 2040 target is a 90% net cut in emissions compared with 1990.
+
+**Pitch angle:** Who owns the clean energy your company helps create, and who could be left behind in the transition?"
+The Good Ventures v3.3.1 EN card #,102,1,TOO MUCH STUFF,GLOBAL PROBLEM,,,Rich countries consume more than their fair share of the planet,,♻️♟️💡♻️,GlobalProblem,GLOBAL PROBLEM,TOO MUCH STUFF,"Rich countries use far more energy and materials than the planet can sustain, and much of it ends up as waste.
+
+**Why it matters:** Degrowth thinkers call for a planned, fair reduction of energy and material use in high-income economies. The circular economy (Ellen MacArthur Foundation) aims to eliminate waste and keep products and materials in use at their highest value.
+
+**Pitch angle:** Does your company help people need less, use things longer, or share more?"
+The Good Ventures v3.3.1 EN card #,103,1,UNFAIR SHARES,GLOBAL PROBLEM,,,Wealth and power pile up for the few while jobs remain insecure,,💡♟️💼💡,GlobalProblem,GLOBAL PROBLEM,UNFAIR SHARES,"Wealth and power pile up at the top, while many jobs stay insecure and poorly paid.
+
+**Why it matters:** Earth4All's inequality turnaround says the richest 10% should take less than 40% of national income. Cooperatives, steward ownership and community wealth building all aim to share value more widely.
+
+**Pitch angle:** Who owns your company, and who shares in what it earns?"
+The Good Ventures v3.3.1 EN card #,104,1,UPROOTED LIVES,GLOBAL PROBLEM,,,Refugees and migrants face danger and lack protection,,💼♟️⚡💼,GlobalProblem,GLOBAL PROBLEM,UPROOTED LIVES,"War, persecution, poverty and climate change force people from their homes, and many face danger and exclusion on the way.
+
+**Why it matters:** Work-integration social enterprises show one response: they hire and train people shut out of the job market, helping newcomers rebuild their lives.
+
+**Pitch angle:** How does your company help new arrivals and the communities receiving them to thrive together?"
+The Good Ventures v3.3.1 EN card #,105,1,VANISHING WILDS,GLOBAL PROBLEM,,,"Forests, animals, and ecosystems are disappearing fast",,💼♻️♟️💼,GlobalProblem,GLOBAL PROBLEM,VANISHING WILDS,"Forests, wetlands, oceans and the species that live in them are disappearing fast.
+
+**Why it matters:** Biosphere integrity and land-system change are among the seven planetary boundaries now breached (Planetary Health Check 2026). The goals for life below water and on land (SDGs 14 and 15) are among the furthest off track (SDSN 2026).
+
+**Pitch angle:** Does your company only do less harm, or does it give nature room to recover?"
+The Good Ventures v3.3.1 EN card #,106,1,ACCESS FOR ALL,PRINCIPLE,,,"Everyone, especially marginalised groups, must access and benefit from services",,,Principle,PRINCIPLE,ACCESS FOR ALL,"Everyone, especially people who are usually left out, should be able to use and benefit from what you offer.
+
+**Where it comes from:** The Doughnut's social foundation sets a minimum that nobody should fall below, from food and health to education and housing.
+
+**In practice:** Accessible design, fair pricing, several languages, and asking excluded groups what stops them."
+The Good Ventures v3.3.1 EN card #,107,1,BETTER TOGETHER,PRINCIPLE,,,Cooperate with peers instead of crushing competitors,,,Principle,PRINCIPLE,BETTER TOGETHER,"Cooperate with others in your field instead of trying to crush them.
+
+**Where it comes from:** 'Cooperation among cooperatives' is one of the seven cooperative principles, and the Zebras movement describes its companies as mutualistic, living in herds.
+
+**In practice:** Share tools and knowledge, partner on bigger projects, and send customers to peers who can serve them better."
+The Good Ventures v3.3.1 EN card #,108,1,BUILT TO LAST,PRINCIPLE,,,"Design things to endure and be repairable, not break quickly",,,Principle,PRINCIPLE,BUILT TO LAST,"Design products and systems to last, to be repaired and to be upgraded, not to break and be replaced.
+
+**Where it comes from:** The circular economy's butterfly diagram puts maintaining, reusing and refurbishing ahead of recycling, and the right-to-repair movement campaigns for laws that require it.
+
+**In practice:** Durable materials, spare parts, repair manuals and long guarantees."
+The Good Ventures v3.3.1 EN card #,109,1,CARE ECONOMY,PRINCIPLE,,,"Put care for people, nature, and communities at the heart of work",,,Principle,PRINCIPLE,CARE ECONOMY,"Put care for people, communities and nature at the centre of the work, instead of treating it as a cost.
+
+**Where it comes from:** Degrowth and wellbeing-economy thinkers call for expanding care and social infrastructure. Ursula K. Le Guin's 'Carrier Bag Theory of Fiction' values gathering and caring over conquest.
+
+**In practice:** Fair pay and time for care work, flexible schedules, and services that support carers."
+The Good Ventures v3.3.1 EN card #,110,1,CHANGE THE RULES,PRINCIPLE,,,Rewrite systems if the old ones don’t serve people or planet,,,Principle,PRINCIPLE,CHANGE THE RULES,"When the rules of a system don't serve people or the planet, work to change them, not just to play by them.
+
+**Where it comes from:** Donella Meadows' leverage points show that changing a system's rules, goals and paradigms has far more effect than adjusting its numbers.
+
+**In practice:** Advocacy, coalitions and policy proposals, and trying out the new rules inside your own organisation."
+The Good Ventures v3.3.1 EN card #,111,1,COMMUNITY FIRST,PRINCIPLE,,,Build on local strengths and keep value in the community,,,Principle,PRINCIPLE,COMMUNITY FIRST,"Build on local strengths and keep the value you create in the community.
+
+**Where it comes from:** Community wealth building (the Preston model) focuses on plural ownership, local spending and fair employment. Regenerative development starts from the 'story of place'.
+
+**In practice:** Hire and buy locally, reinvest locally and let the community shape decisions."
+The Good Ventures v3.3.1 EN card #,112,1,END COLONIAL EXPLOITATION,PRINCIPLE,,,"End systems that exploit people, cultures, and land",,,Principle,PRINCIPLE,END COLONIAL EXPLOITATION,"Refuse to profit from systems that exploit people, cultures or land, especially in the Global South and on Indigenous territories.
+
+**Where it comes from:** Decolonial thinkers show how colonial patterns of extraction persist. Eve Tuck and K. Wayne Yang warn that 'decolonization is not a metaphor': it means concrete change, such as returning land, not just new words.
+
+**In practice:** Know where your materials come from, require free, prior and informed consent, and pay fairly all along the supply chain."
+The Good Ventures v3.3.1 EN card #,113,1,ENOUGH IS ENOUGH,PRINCIPLE,,,Stop endless growth and focus on what people and planet really need,,,Principle,PRINCIPLE,ENOUGH IS ENOUGH,"Stop chasing endless growth and focus on what people and the planet actually need.
+
+**Where it comes from:** Degrowth (Giorgos Kallis, Jason Hickel, Timothée Parrique) and post-growth thinking (Tim Jackson's Prosperity Without Growth). Melanie Rieback's post-growth entrepreneurship aims for a 'flat growth curve'.
+
+**In practice:** Decide what 'big enough' means, measure success by impact rather than size, and share work instead of always expanding."
+The Good Ventures v3.3.1 EN card #,114,1,ETHICAL AI,PRINCIPLE,,,"AI must be safe, fair, and transparent",,,Principle,PRINCIPLE,ETHICAL AI,"Artificial intelligence should be safe, fair, transparent and accountable to the people it affects.
+
+**Where it comes from:** The EU AI Act sorts AI systems by risk and sets stricter rules for higher-risk uses. The Precaution and Privacy First principles apply too.
+
+**In practice:** Test for bias, explain how decisions are made, keep people in charge of important decisions, and don't use AI where it causes harm."
+The Good Ventures v3.3.1 EN card #,115,1,ETHICAL TRADE,PRINCIPLE,,,Workers and suppliers must be treated fairly and with their rights protected,,,Principle,PRINCIPLE,ETHICAL TRADE,"Workers and suppliers all along your supply chain must be treated fairly, with their rights protected.
+
+**Where it comes from:** Human rights and fair work are required topics in B Lab's 2026 B Corp standards. The EU's supply-chain due diligence directive (CSDDD) covers human rights too, though Omnibus I (2026) narrowed it to very large companies.
+
+**In practice:** Know your suppliers, pay fair prices, and fix the problems you find."
+The Good Ventures v3.3.1 EN card #,116,1,FAIR PAY,PRINCIPLE,,,"All workers, across roles and identities, earn fairly with capped gaps",,,Principle,PRINCIPLE,FAIR PAY,"Everyone earns fairly, whatever their role, gender or background, and the gap between the highest and lowest pay is capped.
+
+**Where it comes from:** Earth4All's inequality turnaround, and the Real Living Wage, which Preston's community wealth building helped extend to more than 4,000 local workers.
+
+**In practice:** Pay at least a living wage, publish pay ratios, and close gender and ethnicity pay gaps."
+The Good Ventures v3.3.1 EN card #,117,1,FAIR TAXES,PRINCIPLE,,,"Pay your share where you earn, no loopholes",,,Principle,PRINCIPLE,FAIR TAXES,"Pay your fair share of tax where you earn your money, without loopholes or shifting profits to tax havens.
+
+**Where it comes from:** Taxes fund the schools, hospitals and infrastructure every business depends on, and new global taxes are among the priorities of the SDSN Sustainable Development Report 2026.
+
+**In practice:** Report tax country by country, avoid aggressive tax planning, and support fair tax rules."
+The Good Ventures v3.3.1 EN card #,118,1,FUTURE GENERATIONS,PRINCIPLE,,,"Choices today must protect tomorrow, even seven generations ahead",,,Principle,PRINCIPLE,FUTURE GENERATIONS,"Decisions made today should protect the people who will live after us, even seven generations ahead.
+
+**Where it comes from:** Haudenosaunee seventh-generation thinking, Roman Krznaric's The Good Ancestor, and Wales's Well-being of Future Generations Act (2015) with its Future Generations Commissioner.
+
+**In practice:** Plan for the long term, avoid harm that can't be undone, and give a voice to those not yet born."
+The Good Ventures v3.3.1 EN card #,119,1,GENDER EQUALITY,PRINCIPLE,,,"Everyone deserves equal rights and opportunities, regardless of gender",,,Principle,PRINCIPLE,GENDER EQUALITY,"Everyone deserves equal rights, pay and opportunities, whatever their gender.
+
+**Where it comes from:** Gender equality is part of the Doughnut's social foundation and of Earth4All's empowerment turnaround.
+
+**In practice:** Equal pay, shared parental leave, protection from harassment, and women and gender-diverse people in leadership."
+The Good Ventures v3.3.1 EN card #,120,1,HONEST IMPACT,PRINCIPLE,,,Tell the truth about results (e.g. in an ESG report) without twists,,,Principle,PRINCIPLE,HONEST IMPACT,"Tell the truth about your results, including what didn't work, without exaggerating or cherry-picking.
+
+**Where it comes from:** Greenwashing and impact-washing are common. The EU's green-claims rules (ECGT) ban vague environmental claims from 27 September 2026, and the Five Dimensions of Impact ask what would have happened anyway.
+
+**In practice:** Verified data, clear limits, and reports that show the trade-offs."
+The Good Ventures v3.3.1 EN card #,121,1,LOCAL DECISIONS,PRINCIPLE,,,"Let people closest to the issue in question decide, toward a just transition",,,Principle,PRINCIPLE,LOCAL DECISIONS,"The people closest to an issue should decide about it, especially during a just transition away from harmful industries.
+
+**Where it comes from:** Elinor Ostrom's principles for managing commons include rules fitted to local conditions and collective choice by the people affected.
+
+**In practice:** Participatory planning, local ownership, and decisions made with communities rather than for them."
+The Good Ventures v3.3.1 EN card #,122,1,NATURE'S WEB,PRINCIPLE,,,Protect the variety of life that keeps Earth alive (biodiversity),,,Principle,PRINCIPLE,NATURE'S WEB,"Protect the variety of life, from soil microbes to forests and oceans, that keeps Earth habitable.
+
+**Where it comes from:** Biosphere integrity is one of the planetary boundaries now breached (Planetary Health Check 2026). Biomimicry (Janine Benyus) learns from how nature itself works.
+
+**In practice:** Protect habitats, avoid harmful chemicals, and design with and for local ecosystems."
+The Good Ventures v3.3.1 EN card #,123,1,NO WASTE,PRINCIPLE,,,"Everything should be reused, repaired, recycled, or composted",,,Principle,PRINCIPLE,NO WASTE,"Everything should be reused, repaired, recycled or composted, so that nothing ends up as waste.
+
+**Where it comes from:** The circular economy's first principle is to eliminate waste and pollution, with a technical cycle for materials and a biological cycle for compostables (Ellen MacArthur Foundation). Recycling alone can't keep up if consumption keeps growing.
+
+**In practice:** Design waste out, take products back, and turn by-products into inputs for others."
+The Good Ventures v3.3.1 EN card #,124,1,OPEN SOURCE SPIRIT,PRINCIPLE,,,"Share knowledge, tools and data freely, as commons (e.g. creative commons licenses)",,,Principle,PRINCIPLE,OPEN SOURCE SPIRIT,"Share knowledge, tools and data freely as commons, so others can learn from them and build on them.
+
+**Where it comes from:** Elinor Ostrom showed that commons can thrive with good rules, and Creative Commons and open-source licences make sharing legally clear.
+
+**In practice:** Publish under open licences, document your work, and contribute back to the commons you use."
+The Good Ventures v3.3.1 EN card #,125,1,POLLUTERS PAY,PRINCIPLE,,,"If you cause harm, you clean it up (i.e. PPP, carbon tax, EU ETS)",,,Principle,PRINCIPLE,POLLUTERS PAY,"Whoever causes harm pays to prevent it and clean it up, instead of passing the cost to society or nature.
+
+**Where it comes from:** The polluter-pays principle underlies tools such as carbon taxes and the EU Emissions Trading System. True cost accounting puts a price on hidden costs.
+
+**In practice:** Measure your emissions and pollution, pay for the damage, and cut it at the source."
+The Good Ventures v3.3.1 EN card #,126,1,PRECAUTION,PRINCIPLE,,,"When harm is uncertain, don’t take the risk (new chemicals and materials, AI)",,,Principle,PRINCIPLE,PRECAUTION,"When an activity might cause serious harm and the science isn't settled, don't take the risk.
+
+**Where it comes from:** The precautionary principle is part of EU environmental law and guides decisions on new chemicals, materials and technologies, including AI.
+
+**In practice:** Test before you launch, start small, monitor the effects, and give the people affected a say."
+The Good Ventures v3.3.1 EN card #,127,1,"PREVENT, DON'T PATCH",PRINCIPLE,,,"Solve root causes, not just symptoms (i.e. degrowth, Nature-based Solutions)",,,Principle,PRINCIPLE,"PREVENT, DON'T PATCH","Solve the root causes of a problem, not just its symptoms.
+
+**Where it comes from:** Systems thinking's iceberg model looks below events to patterns, structures and mental models, and the 'fixes that fail' archetype shows how quick fixes backfire. Nature-based solutions work with ecosystems instead of against them.
+
+**In practice:** Ask 'why?' several times before deciding what to build."
+The Good Ventures v3.3.1 EN card #,128,1,PRIVACY FIRST,PRINCIPLE,,,"Protect people’s data and digital rights (e.g. GDPR, CCPA)",,,Principle,PRINCIPLE,PRIVACY FIRST,"Protect people's personal data and digital rights by default.
+
+**Where it comes from:** Data protection laws such as the EU's GDPR and California's CCPA give people rights over their own data.
+
+**In practice:** Collect only what you need, keep it secure, be transparent, and never sell personal data without real consent."
+The Good Ventures v3.3.1 EN card #,129,1,REGENERATION,PRINCIPLE,,,Always repair/restore nature and communities instead of chasing growth,,,Principle,PRINCIPLE,REGENERATION,"Go beyond doing less harm: actively restore nature and communities so living systems can thrive.
+
+**Where it comes from:** Regenerative thinkers such as Carol Sanford, Daniel Christian Wahl and John Fullerton (Capital Institute) aim to increase the capacity of living systems. Watch out: 'regenerative' is often used in marketing without proof.
+
+**In practice:** Measure soil, water, biodiversity and community wellbeing, and leave each place better than you found it."
+The Good Ventures v3.3.1 EN card #,130,1,REPAIR THE PAST,PRINCIPLE,,,Make amends for harm done to people and places,,,Principle,PRINCIPLE,REPAIR THE PAST,"Acknowledge harm done to people and places, and act to make amends.
+
+**Where it comes from:** Edgar Villanueva's Decolonizing Wealth sets out seven steps to healing: grieve, apologise, listen, relate, represent, invest, repair.
+
+**In practice:** Reparative finance, returning land or resources, and sharing power with the people who were harmed."
+The Good Ventures v3.3.1 EN card #,131,1,RESILIENT BY DESIGN,PRINCIPLE,,,Build systems that bend but never break under pressure,,,Principle,PRINCIPLE,RESILIENT BY DESIGN,"Build systems that can bend under pressure and recover, rather than break.
+
+**Where it comes from:** Systems thinking and John Fullerton's regenerative principles both stress balancing efficiency with resilience: over-optimising for efficiency makes a system fragile.
+
+**In practice:** Diverse suppliers, local back-ups, financial reserves and strong relationships."
+The Good Ventures v3.3.1 EN card #,132,1,SPEED OF TRUST,PRINCIPLE,,,"Move at the pace relationships allow, not investors",,,Principle,PRINCIPLE,SPEED OF TRUST,"Move at the pace that relationships allow, not the pace investors demand.
+
+**Where it comes from:** 'Move at the speed of trust' is one of adrienne maree brown's principles in Emergent Strategy.
+
+**In practice:** Take time to listen, build partnerships patiently, and avoid finance that forces rapid growth."
+The Good Ventures v3.3.1 EN card #,133,1,WELLBEING FIRST,PRINCIPLE,,,"Measure success by health, inclusion, and happiness, not just money (post-growth)",,,Principle,PRINCIPLE,WELLBEING FIRST,"Measure success by health, inclusion and happiness, not only by money.
+
+**Where it comes from:** The Wellbeing Economy Alliance (WEAll) names five needs: dignity, nature, connection, fairness and participation. New Zealand's wellbeing budgets and Gross National Happiness put the idea into policy.
+
+**In practice:** Track wellbeing alongside the finances, and let it guide decisions."
+The Good Ventures v3.3.1 EN card #,134,1,COMMUNITY BONDS,VENTURE,,,Neighbours invest in the business and share its returns,,,Venture,VENTURE,COMMUNITY BONDS,"**How it works:** The company raises money from people in its community, who lend or invest smaller amounts and receive modest returns over time. The investors are also its customers, neighbours and supporters.
+
+**Why it matters:** Community shares and similar instruments are among the alternatives to venture capital championed by the Zebras movement, keeping ownership and returns local.
+
+**Trade-off:** Raising money this way is slower and smaller than with big investors, and it depends on strong local trust."
+The Good Ventures v3.3.1 EN card #,135,1,DEPOSIT LOOPS,VENTURE,,,People pay deposits and get them back on returning a product,,,Venture,VENTURE,DEPOSIT LOOPS,"**How it works:** Customers pay a small deposit with a product or its packaging and get it back when they return it, so containers and products come back to be refilled, reused or recycled.
+
+**Why it matters:** The circular economy aims to keep products and materials in use at their highest value, and a deposit gives everyone a reason to close the loop.
+
+**Trade-off:** It needs collection points, cleaning and logistics, and enough users to pay for them."
+The Good Ventures v3.3.1 EN card #,136,1,EVERYONE'S SEAT,VENTURE,,,"Workers, communities, and nature as stakeholders",,,Venture,VENTURE,EVERYONE'S SEAT,"**How it works:** Workers, customers, local communities and even nature get a formal voice in how the company is governed, not only shareholders.
+
+**Why it matters:** Carol Sanford's regenerative business names five stakeholders: customers, co-creators, Earth, communities and investors. Zebras Unite is itself organised as a multi-stakeholder cooperative.
+
+**Trade-off:** Decisions take longer and need good facilitation, but they are more legitimate and resilient."
+The Good Ventures v3.3.1 EN card #,137,1,EXIT TO COMMUNITY,VENTURE,,,Hand the company to users or workers instead of selling equity to investors,,,Venture,VENTURE,EXIT TO COMMUNITY,"**How it works:** Instead of being sold to investors or a bigger company, a startup transfers its ownership to the people who depend on it most: its users, its workers or its community.
+
+**Why it matters:** A conventional 'exit' often hands a mission-driven company to buyers who don't share its purpose. Exit to Community keeps it with the people it serves.
+
+**Trade-off:** Early investors still need a way to be repaid, so the transfer must be planned and financed."
+The Good Ventures v3.3.1 EN card #,138,1,FREEMIUM,VENTURE,,,Basic service is free but premium features are paid,,,Venture,VENTURE,FREEMIUM,"**How it works:** A basic version is free for everyone, and some users pay for extra features, support or capacity. The paying users fund access for the rest.
+
+**Why it matters:** It works like a cross-subsidy, where profitable lines fund free or discounted services: one of the classic social enterprise models described by Kim Alter.
+
+**Trade-off:** When the free part is funded by advertising or by selling user data, the users become the product. Pair it with honest limits and strong privacy."
+The Good Ventures v3.3.1 EN card #,139,1,NATURE'S VOICE,VENTURE,,,Give ecosystems a voice in decisions (nature as shareholder),,,Venture,VENTURE,NATURE'S VOICE,"**How it works:** The company gives ecosystems a formal say, for example a seat on the board for someone who speaks for nature, or an ownership structure that makes the planet the beneficiary.
+
+**Why it matters:** When Patagonia's founders transferred the company in 2022, they announced that 'Earth is now our only shareholder'. Ecuador's 2008 constitution recognises the rights of nature, and 'nature on the board' is one of the deep design changes DEAL and ECOnGOOD point to.
+
+**Trade-off:** Someone has to speak for nature, so the company must decide who, and how they are held to account."
+The Good Ventures v3.3.1 EN card #,140,1,NONPROFIT ENTERPRISE,VENTURE,,,"No dividends are paid, but you earn and cover your own income",,,Venture,VENTURE,NONPROFIT ENTERPRISE,"**How it works:** The company sells products or services like any business but pays no dividends to owners: income covers fair salaries, and everything else goes back into the mission.
+
+**Why it matters:** Radically Open Security, co-founded by Melanie Rieback, is described as the world's first not-for-profit cybersecurity company. Her Post Growth Entrepreneurship method builds on this model.
+
+**Trade-off:** With no profits for owners, investors are less interested, so these companies usually grow from their own revenue."
+The Good Ventures v3.3.1 EN card #,141,1,PAY-AS-YOU-GO,VENTURE,,,People pay only for what they use instead of unecessary bulks,,,Venture,VENTURE,PAY-AS-YOU-GO,"**How it works:** People pay small amounts for what they actually use, such as energy, water, data or equipment time, instead of big upfront purchases or bulk packs.
+
+**Why it matters:** It opens access for people who can't afford large one-off costs, and encourages using only what is needed.
+
+**Trade-off:** The company carries the upfront costs, so it needs patient finance, and prices must stay fair for those who pay most often."
+The Good Ventures v3.3.1 EN card #,142,1,PLATFORM CO-OPS,VENTURE,,,Online services owned and run by their users,,,Venture,VENTURE,PLATFORM CO-OPS,"**How it works:** An online platform, such as a marketplace, app or delivery service, is owned and governed by the people who use it or work on it.
+
+**Why it matters:** Platform cooperativism (Trebor Scholz, Nathan Schneider) applies the cooperative principles of democratic member control and member economic participation to the digital economy.
+
+**Trade-off:** Platform co-ops compete with venture-funded platforms that can run at a loss for years to win the market."
+The Good Ventures v3.3.1 EN card #,143,1,PURPOSE LOCKED,VENTURE,,,Steward ownership (votes separated from profits) or a legal mission lock,,,Venture,VENTURE,PURPOSE LOCKED,"**How it works:** The company's structure protects its mission. In steward ownership, voting control stays with people connected to the mission and profits serve the purpose. Other options are legal mission locks, such as the asset lock of the UK Community Interest Company.
+
+**Examples:** Patagonia (2022), Ecosia, and foundation-owned companies such as Bosch and Carlsberg.
+
+**Trade-off:** Owners give up the option of selling the company for personal gain, and investors receive capped returns at most."
+The Good Ventures v3.3.1 EN card #,144,1,REVENUE-BASED FINANCE,VENTURE,,,"Repay investors from a share of revenue, not an exit",,,Venture,VENTURE,REVENUE-BASED FINANCE,"**How it works:** Investors provide money up front and are repaid with a percentage of the company's revenue until an agreed cap is reached. Nobody needs to sell the company to get their money back.
+
+**Why it matters:** It is one of the alternatives to venture capital promoted by the Zebras movement, letting companies grow at their own pace.
+
+**Trade-off:** Repayments start early and take a share of income, so it suits companies that already earn revenue."
+The Good Ventures v3.3.1 EN card #,145,1,SELF-MANAGEMENT,VENTURE,,,Teams decide together without a top-down boss,,,Venture,VENTURE,SELF-MANAGEMENT,"**How it works:** Teams organise their own work and make decisions together, sharing responsibility instead of answering to a top-down boss.
+
+**Why it matters:** Elinor Ostrom found that groups manage shared resources well when the people affected help make the rules. Self-managed teams apply the same idea at work.
+
+**Trade-off:** It needs clear agreements, trust and time for decisions, or informal power hierarchies creep back in."
+The Good Ventures v3.3.1 EN card #,146,1,SHARED COMMONS LICENSING,VENTURE,,,Fair-use licensing for shared tools or knowledge upkeep,,,Venture,VENTURE,SHARED COMMONS LICENSING,"**How it works:** Knowledge, designs, software or tools are shared under open licences, such as Creative Commons, so others can use and build on them. Income comes from services, support or contributions that keep the commons maintained.
+
+**Why it matters:** Nonprofit Ventures releases its Post Growth Entrepreneurship workshop under CC BY-SA 4.0, and The Good Ventures itself is licensed CC BY-NC-SA 4.0.
+
+**Trade-off:** Others can use what you share, so your income has to come from the value you add around it."
+The Good Ventures v3.3.1 EN card #,147,1,SHARED DATA PROFITS,VENTURE,,,People earn when their data creates value for others,,,Venture,VENTURE,SHARED DATA PROFITS,"**How it works:** When people's data creates value, for example in research, mapping or product design, they share in the income and decide how it is used, often through a data cooperative or trust.
+
+**Why it matters:** In most digital business models, the people who generate the data get nothing back. Sharing the profits turns them into partners.
+
+**Trade-off:** It needs strong privacy protection, transparency and fair rules for working out who has earned what."
+The Good Ventures v3.3.1 EN card #,148,1,SHARED OWNERSHIP,VENTURE,,,Cooperative where workers and community own the business,,,Venture,VENTURE,SHARED OWNERSHIP,"**How it works:** The company is a cooperative owned and democratically controlled by its workers, its community or both, usually on the basis of one member, one vote.
+
+**Examples:** The Mondragon cooperative group in the Basque Country, and Cleveland's Evergreen Cooperatives, which inspired the community wealth building of Preston (UK).
+
+**Trade-off:** Co-ops can find it harder to raise outside capital, because investors can't buy control."
+The Good Ventures v3.3.1 EN card #,149,1,SHARED SAVINGS,VENTURE,,,Customers and providers split cost savings,,,Venture,VENTURE,SHARED SAVINGS,"**How it works:** When a product or service saves the customer money, for example by cutting energy or water use, the savings are split between the customer and the provider.
+
+**Why it matters:** The provider only earns when it delivers real savings, so both sides share the same goal: using less.
+
+**Trade-off:** It needs trusted measurement of 'before' and 'after', and patience while the savings build up."
+The Good Ventures v3.3.1 EN card #,150,1,SLIDING SCALE,VENTURE,,,Those who can pay more cover those who can’t,,,Venture,VENTURE,SLIDING SCALE,"**How it works:** Prices depend on what people can afford: those who can pay more do, so others can pay less or nothing.
+
+**Why it matters:** It is a form of cross-subsidy, one of the classic social enterprise models described by Kim Alter, and it keeps services open to everyone.
+
+**Trade-off:** It relies on honesty and solidarity, and on enough customers paying the higher rates."
+The Good Ventures v3.3.1 EN card #,151,1,STUFF-AS-A-SERVICE,VENTURE,,,Rent or lease products instead of selling them,,,Venture,VENTURE,STUFF-AS-A-SERVICE,"**How it works:** Instead of selling products, the company rents or leases them and stays responsible for maintenance, repair and taking them back.
+
+**Why it matters:** When the company keeps ownership, durable and repairable products pay off. It fits the circular economy's aim of keeping products in use at their highest value.
+
+**Trade-off:** The company needs capital to own the products up front, and customers have to trust the service."
+The Good Ventures v3.3.1 EN card #,152,1,SUBSCRIPTIONS,VENTURE,,,Members pay a regular fee for ongoing access,,,Venture,VENTURE,SUBSCRIPTIONS,"**How it works:** Members pay a regular fee for ongoing access to products, services or a community.
+
+**Why it matters:** Steady, predictable income lets a company grow from its own revenue instead of outside investment: the bootstrapping route championed by post-growth entrepreneurship.
+
+**Trade-off:** Members must keep seeing value, and fees must stay fair for people on lower incomes."
+The Good Ventures v3.3.1 EN card #,153,1,WORK INTEGRATION,VENTURE,,,Hire and train people shut out of the job market,,,Venture,VENTURE,WORK INTEGRATION,"**How it works:** The company hires and trains people shut out of the job market, such as long-term unemployed people, refugees, formerly incarcerated people or people with disabilities, while selling products or services.
+
+**Why it matters:** Work-integration social enterprises (WISEs) are a well-established social enterprise model across Europe.
+
+**Trade-off:** Extra training and support can lower short-term productivity, but they build skills, income and community resilience."
+The Good Ventures v3.3.1 EN card #,154,1,PUBLIC GRANTS,SUPPORT,,,Governments give money to support projects on sustainability,,⚡,Support,SUPPORT,PUBLIC GRANTS,"Money from governments and public agencies for projects in the public interest, such as sustainability or innovation.
+
+**Good to know:** Grants don't have to be repaid and don't take any ownership.
+
+**Watch out:** Applications and reporting take time, and priorities change with politics, so don't let grant cycles set your mission.
+
+**Field:** Energy & Infrastructure. Earn it by pitching a company with a Energy & Infrastructure Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,155,1,CROWDFUNDING,SUPPORT,,,Many small contributions add up to real project funding,,💡,Support,SUPPORT,CROWDFUNDING,"Many people each contribute a small amount, often in return for a reward, a product or a share, to fund a project together.
+
+**Good to know:** It tests whether people really want what you offer, and builds a community of supporters before you launch.
+
+**Watch out:** Campaigns take a lot of work, and failing to deliver can damage trust.
+
+**Field:** Innovation. Earn it by pitching a company with a Innovation Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,156,1,GOOD LAWS,SUPPORT,,,"Laws and rules that make it easier to run fair, green businesses",,💼,Support,SUPPORT,GOOD LAWS,"Laws and rules that make it easier to run fair, green businesses, from social enterprise legal forms to rules against greenwashing.
+
+**Good to know:** Examples include the UK Community Interest Company, Italy's Società  Benefit and the EU's Social Economy Action Plan.
+
+**Watch out:** Laws can be rolled back, as the EU's Omnibus I (2026) did with sustainability reporting. Protections built into your company's structure last longer.
+
+**Field:** Governance. Earn it by pitching a company with a Governance Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,157,1,GOOD MARKET,SUPPORT,,,You are listed on a distinguished list of social enterprises,,💡,Support,SUPPORT,GOOD MARKET,"Your company is listed in a curated directory or marketplace of trusted social enterprises, which brings visibility and credibility.
+
+**Good to know:** Listings and certifications, such as B Corp, help customers find businesses with verified practices.
+
+**Watch out:** A listing shows what you do today, so keep earning it.
+
+**Field:** Innovation. Earn it by pitching a company with a Innovation Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,158,1,GREEN FUNDS,SUPPORT,,,Money that builds clean energy and transport,,⚡,Support,SUPPORT,GREEN FUNDS,"Money dedicated to clean energy, transport and other climate solutions, from green banks, funds or public programmes.
+
+**Good to know:** Ethical banks such as Triodos and GLS lend only to projects with social or environmental value.
+
+**Watch out:** Check that 'green' means real impact, not just a label.
+
+**Field:** Energy & Infrastructure. Earn it by pitching a company with a Energy & Infrastructure Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,159,1,IMPACT INVESTORS,SUPPORT,,,"People who invest in doing good, not just making money",,💼,Support,SUPPORT,IMPACT BACKERS,"Investors who want their money to create social or environmental benefit as well as a financial return.
+
+**Good to know:** Patient capital, revenue-based financing and capped returns let impact investors back a company without forcing an exit.
+
+**Watch out:** Ask what they expect in return, and how fast. Investor ownership can bring exit pressure that pulls a company away from its mission.
+
+**Field:** Governance. Earn it by pitching a company with a Governance Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,160,1,INFRASTRUCTURE,SUPPORT,,,Public infrastructure that makes your supply chain more optimal,,⚡,Support,SUPPORT,INFRASTRUCTURE,"Public infrastructure, such as roads, rail, energy grids, broadband and logistics hubs, that makes your supply chain cheaper and easier to run.
+
+**Good to know:** Shared infrastructure benefits everyone who uses it, which is why it is often public or run as a commons.
+
+**Watch out:** Depending on infrastructure you don't control is a risk if it isn't maintained.
+
+**Field:** Energy & Infrastructure. Earn it by pitching a company with a Energy & Infrastructure Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,161,1,NO WASTE CAMPAIGN,SUPPORT,,,Public support for businesses that ditch single-use products,,♻️,Support,SUPPORT,ZERO-WASTE CAMPAIGNS,"Public campaigns and policies that back businesses ditching single-use products and packaging.
+
+**Good to know:** They change customers' habits and can open new markets for refill, reuse and repair.
+
+**Watch out:** Campaigns come and go, so build a model that also works without them.
+
+**Field:** Waste Management. Earn it by pitching a company with a Waste Management Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,162,1,PARTNERSHIP,SUPPORT,,,One company's waste is another company's supply,,♻️,Support,SUPPORT,PARTNERSHIP,"One company's waste or by-product becomes another company's raw material, saving money and resources for both.
+
+**Good to know:** This is called industrial symbiosis, and it serves the circular economy's aim of keeping materials in use.
+
+**Watch out:** The partners depend on each other, so agree on quality, quantities and what happens if one side changes.
+
+**Field:** Waste Management. Earn it by pitching a company with a Waste Management Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,163,1,PHILANTHROPY,SUPPORT,,,Donations support bold experiments and new ideas,,💡,Support,SUPPORT,PHILANTHROPY,"Donations from individuals and foundations that support bold experiments, research and new ideas that markets won't fund yet.
+
+**Good to know:** Philanthropic money can take risks that investors won't.
+
+**Watch out:** Edgar Villanueva's Decolonizing Wealth asks who controls philanthropic money and how it was made. Let communities lead.
+
+**Field:** Innovation. Earn it by pitching a company with a Innovation Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,164,1,PRIVATE GRANTS,SUPPORT,,,Foundations give money to support social and green projects,,💼,Support,SUPPORT,PRIVATE GRANTS,"Foundations and trusts give money for social and environmental projects that match their goals.
+
+**Good to know:** Like public grants, they don't take ownership or need repaying, and some also offer advice and networks.
+
+**Watch out:** Funders' priorities shift, so avoid depending on a single grant.
+
+**Field:** Governance. Earn it by pitching a company with a Governance Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,165,1,RECYCLING REWARDS,SUPPORT,,,"Money to help companies reuse, recycle, compost more and waste less",,♻️,Support,SUPPORT,RECYCLING REWARDS,"Funding, subsidies or rewards that help companies reuse, recycle and compost more and waste less.
+
+**Good to know:** They make circular choices cheaper than throwing things away.
+
+**Watch out:** The circular economy puts reuse and repair ahead of recycling, which loses value with every cycle.
+
+**Field:** Waste Management. Earn it by pitching a company with a Waste Management Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,166,1,SOLIDARITY,SUPPORT,,,"Communities share time, skills, and care to support each other",,♟️,Support,SUPPORT,SOLIDARITY,"Communities support each other by sharing time, skills, tools and care, outside the money economy.
+
+**Good to know:** DEAL urges looking beyond the market to the household, the commons and the state, which all create value.
+
+**Watch out:** Solidarity runs on goodwill and time, so give back to the people who give it.
+
+**Field:** Society. Earn it by pitching a company with a Society Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,167,1,TRAINING,SUPPORT,,,Training course on managing social enterprises optimally,,♟️,Support,SUPPORT,TRAINING,"Courses and mentoring that build the skills to run a social or regenerative enterprise well.
+
+**Good to know:** Programmes such as Nonprofit Ventures' Post Growth Entrepreneurship training and DEAL's Doughnut Design for Business help founders design ownership, governance and finance around their purpose.
+
+**Watch out:** Choose training that matches your values, not only growth playbooks.
+
+**Field:** Society. Earn it by pitching a company with a Society Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,168,1,BASIC INCOME,SUPPORT,,,An unconditional safety net to create without fearing for survival,,♟️,Support,SUPPORT,UNIVERSAL BASIC INCOME,"A regular cash payment to every individual, unconditional and universal, high enough to live on and take part in society.
+
+**Good to know:** A secure floor lets people start projects, care for others, learn and take creative risks without fearing for their survival. It is discussed alongside universal basic services in wellbeing-economy and degrowth debates.
+
+**Watch out:** How it is funded and set decides how much it reduces inequality.
+
+**Field:** Society. Earn it by pitching a company with a Society Craft, or a Joker Craft."
+The Good Ventures v3.3.1 EN card #,169,1,SPECIALIST,MISSION,,,Complete 3 companies of the same Craft Field (Joker allowed only once),,🎓,Secret,MISSION,SPECIALIST,"Complete 3 companies (with their Support) in the same Craft Field.
+- One of the three may use a Joker Craft (or a Principle turned into a Craft by Ethics First). The other two need regular Crafts of that Field.
+- There are only 3 Supports per Field, so keep an eye on the Support row of the Open Market.
+- Worth +4 at the end of the game."
+The Good Ventures v3.3.1 EN card #,170,1,MAGICIAN,MISSION,,,Have 3 active Magic combos anywhere in your portfolio,,🧙,Secret,MISSION,MAGICIAN,"Have 3 active Magic combos anywhere in your portfolio.
+- The companies don't need to be complete or to have any other cards.
+- A combo counts only while its card is active: one disabled by a Risk doesn't count until the Risk is overcome.
+- Each combo is also worth +2 on its own. The mission adds +4 at the end."
+The Good Ventures v3.3.1 EN card #,171,1,DAREDEVIL,MISSION,,,Overcome 3 Risks (a new card over each); accept a third Risk when it appears,,😈,Secret,MISSION,DAREDEVIL,"Overcome 3 Risks anywhere in your portfolio.
+- To overcome a Risk, play a new card of its type over it.
+- Each company can hold only one Risk, so you need Risks on three companies. They don't need to be complete or to have other cards.
+- Once you have 2 Risks, the game asks whether to play or discard each new one: play it.
+- Each Risk overcome is also worth +2. The mission adds +4 at the end."
+The Good Ventures v3.3.1 EN card #,172,1,PLAYTESTER,MISSION,,,1 complete + 4 incomplete companies with Fields the Global Problem needs,,🎭,Secret,MISSION,PLAYTESTER,"Have at least 1 complete company and at least 4 more unfinished ones, all working in Fields the Global Problem needs.
+- The complete company counts by its Support's Field.
+- An unfinished company counts if its Craft is in one of the Global Problem's Fields. It needs no other cards.
+- Joker Crafts count, since they can be pitched for any Field.
+- Worth +4 at the end of the game."
+The Good Ventures v3.3.1 EN card #,173,1,COLLECTOR,MISSION,,,Have companies with 5 different Craft Fields and Audience,,💌,Secret,MISSION,COLLECTOR,"Have companies covering all 5 Craft Fields: Society, Waste Management, Energy & Infrastructure, Innovation and Governance.
+- Each counted company needs an active Audience and a Craft. It doesn't need to be complete or to have other cards.
+- One Joker Craft can stand in for one missing Field.
+- Worth +4 at the end of the game."
+The Good Ventures v3.3.1 EN card #,174,1,JOKER,MISSION,,,Complete 2 companies with a Joker Craft + 1 with a regular Craft Field,,🃏,Secret,MISSION,JOKER,"Complete 3 companies (with their Support): 2 with a Joker Craft and 1 with a regular Craft.
+- A Principle turned into a Craft by Ethics First doesn't count as a Joker Craft here.
+- Worth +4 at the end of the game."
+The Good Ventures v3.3.1 EN card #,175,1,CHAMELEON,MISSION,,,"Have Magic combos with both ""Storytelling"" and ""Ethics First""",,🦎,Secret,MISSION,CHAMELEON,"Have both the Storytelling and the Ethics First Magic in active combos.
+- They can be on different companies, complete or not, with no other cards needed.
+- Both are in the Craft deck: draw Crafts or watch the Craft row of the Open Market.
+- Worth +4 at the end of the game, on top of +2 for each combo."
+The Good Ventures v3.3.1 EN card #,176,1,TREEHUGGER,MISSION,,,Complete 4 companies explicitly related to animals or plants,,🌳,Secret,MISSION,TREEHUGGER,"Complete 4 companies (with their Support) that are explicitly related to animals or plants.
+- The link can be named on one of the company's cards, or made clear in your pitch.
+- The game checks that you have 4 complete companies. At the end you say whether they meet the condition, and the other players confirm.
+- Worth +4 at the end of the game."
