@@ -15,9 +15,9 @@
   "vars": {
     // Your Google Sheet, published as CSV (File > Share > Publish to web).
     // Leave empty to use data/cards.csv from this repository.
-    "CARDS_CSV_URL": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnuLGymCrEFLoV3-N8ika2e_kKpdf7I5ojSN3ccWkDM7028jOLJdwyMIv9zJmYxZiDiO1gIJ8qhiwy/pub?gid=32700406&single=true&output=csv",
+    "CARDS_CSV_URL": "replace with own URL",
     // Where the card images live. Leave empty to draw the cards from the sheet data instead.
-    "IMAGE_BASE_URL": "https://gamificationglobal.com/tgv-cards/",
+    "IMAGE_BASE_URL": "replace with own URL",
     // File names: {id} = card ID (e.g. 045), {deck} = audience, venture, craft,
     // principle, support, problem or mission.
     "IMAGE_FRONT": "{id}.jpg",
