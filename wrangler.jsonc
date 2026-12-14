@@ -15,9 +15,9 @@
   "vars": {
     // Your Google Sheet, published as CSV (File > Share > Publish to web).
     // Leave empty to use data/cards.csv from this repository.
-    "CARDS_CSV_URL": "replace with own URL",
+    "CARDS_CSV_URL": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnuLGymCrEFLoV3-N8ika2e_kKpdf7I5ojSN3ccWkDM7028jOLJdwyMIv9zJmYxZiDiO1gIJ8qhiwy/pub?gid=32700406&single=true&output=csv",
     // Where the card images live. Leave empty to draw the cards from the sheet data instead.
-    "IMAGE_BASE_URL": "replace with own URL",
+    "IMAGE_BASE_URL": "/cards/",
     // File names: {id} = card ID (e.g. 045), {deck} = audience, venture, craft,
     // principle, support, problem or mission.
     "IMAGE_FRONT": "{id}.jpg",
@@ -27,27 +27,4 @@
     // Link to the public source code (the AGPL asks you to offer it to players).
     "SOURCE_URL": "https://github.com/itsantonis/good-ventures-online"
   }
-{
-  // ...
-  "observability": {
-    "enabled": true,
-    "head_sampling_rate": 1,
-    "redact_query_string": false,
-    "logs": {
-      "enabled": true,
-      "head_sampling_rate": 1,
-      "invocation_logs": true,
-      "persist": true
-    },
-    "traces": {
-      "enabled": true,
-      "head_sampling_rate": 1,
-      "persist": true
-    },
-    "issues": {
-      "enabled": true
-    }
-  },
-  // ...
-}
 }
